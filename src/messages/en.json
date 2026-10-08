@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Cathedral Park",
-    "description": "Complete guide to Cathedral Park in Chișinău, Moldova. Learn about this scenic spot, its location, visiting information, and travel tips."
+    "title": "Cathedral Park Chișinău | Parcul Catedralei Visitor Guide",
+    "description": "Explore Cathedral Park (Parcul Catedralei) in Chișinău, Moldova. Find its location, free entry information, transport tips, cathedral highlights and nearby sights."
   },
   "header": {
     "home": "Home",
@@ -11,10 +11,11 @@
     "backToHome": "Back to Home"
   },
   "hero": {
-    "title": "Cathedral Park",
+    "title": "Cathedral Park Chișinău",
     "subtitle": "Park · Chișinău",
     "rating": "4.7",
-    "reviewCount": "13,741 reviews",
+    "reviewCount": "13,954 reviews",
+    "ratingSource": "Google Maps · checked Oct 2026",
     "type": "Park",
     "openMaps": "View on Google Maps"
   },
@@ -95,7 +96,8 @@
     "city": "City",
     "cityValue": "Chișinău",
     "googleRating": "Google Rating",
-    "googleRatingValue": "4.7 (13,741)",
+    "googleRatingValue": "4.7 (13,954)",
+    "ratingNote": "Rating sourced from Google Maps, verified October 2026.",
     "address": "Address",
     "addressValue": "The Great National Assembly Square, Chișinău, Moldova",
     "plusCode": "Plus Code",
@@ -251,44 +253,7 @@
     "title": "Visitor Reviews",
     "declaration": "Visitor feedback can be viewed via Google Maps.",
     "moreReviews": "View more reviews on Google Maps",
-    "items": [
-      {
-        "name": "Ion P.",
-        "rating": 5,
-        "date": "2026-04-12",
-        "text": "A beautiful park in the heart of Chișinău. The Nativity Cathedral is stunning, and the park is perfect for a peaceful walk any time of day."
-      },
-      {
-        "name": "Maria S.",
-        "rating": 5,
-        "date": "2026-03-28",
-        "text": "One of my favorite places in the city. Beautiful in every season, and the cathedral is absolutely magnificent. Great for photos and relaxation."
-      },
-      {
-        "name": "Andrei M.",
-        "rating": 5,
-        "date": "2026-05-01",
-        "text": "A must-visit when in Chișinău. The park is well-maintained, and the atmosphere is very peaceful. Love the historic surroundings."
-      },
-      {
-        "name": "Elena T.",
-        "rating": 5,
-        "date": "2026-02-15",
-        "text": "Beautiful park with lovely alleys and greenery. The cathedral is breathtaking, and the location is so central. Perfect for a relaxing break."
-      },
-      {
-        "name": "Victor C.",
-        "rating": 5,
-        "date": "2025-10-22",
-        "text": "A central gathering place with so much history. The park and cathedral together create a beautiful and meaningful space in the city center."
-      },
-      {
-        "name": "Ana L.",
-        "rating": 5,
-        "date": "2025-08-09",
-        "text": "Beautiful any time of year. The park is clean, the cathedral is impressive, and it's a great place to escape the city bustle for a while."
-      }
-    ]
+    "items": []
   },
   "mapSection": {
     "title": "Map Location",
@@ -368,7 +333,7 @@
     "saved": "Preferences saved!"
   },
   "officialManagement": {
-    "title": "About Cathedral Park",
+    "title": "Park Management & Preservation",
     "text": "Cathedral Park is a major public park in the centre of Chișinău, Moldova, located at the Great National Assembly Square. It is a perfect example of combining city history with nature, centered around the Nativity Cathedral. The park and cathedral area are jointly maintained, preserved for historical heritage, and managed for tourism by the Ministry of Culture of the Republic of Moldova and the Chisinau City Hall."
   }
 }

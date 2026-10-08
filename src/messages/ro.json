@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Parcul Catedralei",
-    "description": "Ghid complet pentru Parcul Catedralei din Chișinău, Moldova. Aflați despre acest loc scenic, locația sa, informații de vizitare și sfaturi de călătorie."
+    "title": "Parcul Catedralei Chișinău – Ghid de vizitare și obiective",
+    "description": "Descoperă Parcul Catedralei (Cathedral Park) din Chișinău, Moldova. Află locația, informații despre accesul gratuit, sfaturi de transport, highlights ale catedralei și obiectivele din apropiere."
   },
   "header": {
     "home": "Acasă",
@@ -11,10 +11,11 @@
     "backToHome": "Înapoi la Acasă"
   },
   "hero": {
-    "title": "Parcul Catedralei",
+    "title": "Parcul Catedralei din Chișinău",
     "subtitle": "Parc · Chișinău",
     "rating": "4.7",
-    "reviewCount": "13.741 recenzii",
+    "reviewCount": "13.954 recenzii",
+    "ratingSource": "Google Maps · verificat oct. 2026",
     "type": "Parc",
     "openMaps": "Vezi pe Google Maps"
   },
@@ -95,7 +96,8 @@
     "city": "Oraș",
     "cityValue": "Chișinău",
     "googleRating": "Evaluare Google",
-    "googleRatingValue": "4.7 (13.741)",
+    "googleRatingValue": "4.7 (13.954)",
+    "ratingNote": "Evaluarea este preluată din Google Maps, verificată în octombrie 2026.",
     "address": "Adresă",
     "addressValue": "Piața Marii Adunări Naționale, Chișinău, Moldova",
     "plusCode": "Cod Plus",
@@ -251,44 +253,7 @@
     "title": "Recenzii ale Vizitatorilor",
     "declaration": "Feedback-ul vizitatorilor poate fi vizualizat prin Google Maps.",
     "moreReviews": "Vezi mai multe recenzii pe Google Maps",
-    "items": [
-      {
-        "name": "Ion P.",
-        "rating": 5,
-        "date": "2026-04-12",
-        "text": "Un parc frumos în inima Chișinăului. Catedrala Nașterii Domnului este impresionantă, iar parcul este perfect pentru o plimbare pașnică la orice oră."
-      },
-      {
-        "name": "Maria S.",
-        "rating": 5,
-        "date": "2026-03-28",
-        "text": "Unul dintre locurile mele preferate din oraș. Frumos în fiecare anotimp, iar catedrala este absolut magnifică. Grozav pentru fotografii și relaxare."
-      },
-      {
-        "name": "Andrei M.",
-        "rating": 5,
-        "date": "2026-05-01",
-        "text": "Un loc de vizitat obligatoriu când sunteți în Chișinău. Parcul este bine întreținut, iar atmosfera este foarte pașnică. Ador împrejurimile istorice."
-      },
-      {
-        "name": "Elena T.",
-        "rating": 5,
-        "date": "2026-02-15",
-        "text": "Parc frumos cu alei încântătoare și verdeață. Catedrala este spectaculoasă, iar locația este atât de centrală. Perfect pentru o pauză de relaxare."
-      },
-      {
-        "name": "Victor C.",
-        "rating": 5,
-        "date": "2025-10-22",
-        "text": "Un loc central de întâlnire cu atât de multă istorie. Parcul și catedrala împreună creează un spațiu frumos și semnificativ în centru orașului."
-      },
-      {
-        "name": "Ana L.",
-        "rating": 5,
-        "date": "2025-08-09",
-        "text": "Frumos în orice moment al anului. Parcul este curat, catedrala este impresionantă, iar acesta este un loc grozav pentru a scăpa de agitația orașului pentru o vreme."
-      }
-    ]
+    "items": []
   },
   "mapSection": {
     "title": "Locație pe Hartă",
@@ -368,7 +333,7 @@
     "saved": "Preferințe salvate!"
   },
   "officialManagement": {
-    "title": "Despre Parcul Catedralei",
+    "title": "Administrarea și Conservarea Parcului",
     "text": "Parcul Catedralei este un parc public major în centrul Chișinăului, Moldova, situat în Piața Marii Adunări Naționale. Este un exemplu perfect de combinare a istoriei orașului cu natura, centrat în jurul Catedralei Nașterii Domnului. Zona parcului și a catedralei este întreținută zilnic, protejată pentru patrimoniul istoric și administrată pentru turism în comun de către Ministerul Culturii al Republicii Moldova și Primăria Chișinău."
   }
 }

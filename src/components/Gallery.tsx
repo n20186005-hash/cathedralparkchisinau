@@ -129,7 +129,7 @@ export default function Gallery() {
                 </button>
               )}
               <a
-                href="https://maps.app.goo.gl/dq2NxwG4w3bssWNw9"
+                href="https://maps.app.goo.gl/xm7dScKtx7scphHj9"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm hover:underline"

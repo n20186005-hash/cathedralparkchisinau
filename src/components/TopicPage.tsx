@@ -1,3 +1,5 @@
+import NearbyDirectory from '@/components/NearbyDirectory';
+import { attractions, featuredParks } from '@/lib/nearby';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { topics, type TopicKey } from '@/lib/topicContent';
@@ -47,6 +49,9 @@ export default function TopicPage({
                   </p>
                 </div>
               ))}
+            </div>
+            <div className="mt-12">
+              <NearbyDirectory locale={locale} places={topicKey === 'parks-in-chisinau' ? featuredParks : attractions} />
             </div>
           </div>
         </section>

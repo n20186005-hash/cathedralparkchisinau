@@ -1,5 +1,6 @@
 'use client';
 
+import { useParams } from 'next/navigation';
 import { useLocale } from 'next-intl';
 import { useRouter, usePathname, routing, type Locale } from '@/i18n/routing';
 import { useState, useRef, useEffect } from 'react';
@@ -15,6 +16,7 @@ export default function LanguageToggle() {
   const locale = useLocale();
   const router = useRouter();
   const pathname = usePathname();
+  const { slug } = useParams<{ slug?: string }>();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -33,8 +35,12 @@ export default function LanguageToggle() {
     
     if (next === locale) return;
 
-    // Use next-intl router to navigate with locale handling
-    router.replace(pathname, { locale: next } as any);
+    if (pathname === '/things-to-do-near-cathedral-park/[slug]') {
+      if (slug) router.replace({ pathname, params: { slug } }, { locale: next });
+      return;
+    }
+
+    router.replace(pathname, { locale: next });
   }
 
   return (

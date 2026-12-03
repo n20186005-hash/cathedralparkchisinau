@@ -1,7 +1,8 @@
+import { attractions, attractionPath, nearbyPath } from '@/lib/nearby';
 import type { MetadataRoute } from 'next';
 import { SITE_URL, LOCALES, HREFLANG } from '@/lib/seo';
 
-const pagePaths = ['', '/things-to-do-near-cathedral-park', '/parks-in-chisinau'];
+const pagePaths = ['', nearbyPath, '/parks-in-chisinau', ...attractions.map(({ slug }) => attractionPath(slug))];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const out: MetadataRoute.Sitemap = [];
@@ -16,7 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const loc of LOCALES) {
       out.push({
         url: `${SITE_URL}/${loc}${p}`,
-        lastModified: new Date(),
         changeFrequency: p === '' ? 'monthly' : 'yearly',
         priority: p === '' ? 1 : 0.6,
         alternates: { languages },

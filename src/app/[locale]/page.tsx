@@ -1,4 +1,6 @@
 import { setRequestLocale } from 'next-intl/server';
+import { directoryTitle, nearbyPath } from '@/lib/nearby';
+import type { AppLocale } from '@/lib/seo';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
@@ -42,6 +44,11 @@ export default async function HomePage({
         <Gallery />
         <Reviews />
         <MapEmbed />
+        <div className="section-padding text-center">
+          <a className="font-medium underline" style={{ color: 'var(--accent)' }} href={`/${locale}${nearbyPath}`}>
+            {directoryTitle[locale as AppLocale]}
+          </a>
+        </div>
       </main>
       <Footer />
     </>

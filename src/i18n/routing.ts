@@ -4,6 +4,7 @@ import { createNavigation } from 'next-intl/navigation';
 export const routing = defineRouting({
   locales: ['zh', 'en', 'ro', 'ru'],
   defaultLocale: 'zh',
+  alternateLinks: false,
   localePrefix: {
     mode: 'always',
   },
@@ -13,6 +14,7 @@ export const routing = defineRouting({
     '/terms-of-service': '/terms-of-service',
     '/cookie-settings': '/cookie-settings',
     '/things-to-do-near-cathedral-park': '/things-to-do-near-cathedral-park',
+    '/things-to-do-near-cathedral-park/[slug]': '/things-to-do-near-cathedral-park/[slug]',
     '/parks-in-chisinau': '/parks-in-chisinau',
   },
 });

@@ -3,10 +3,10 @@ import type { AppLocale } from './seo';
 type Translation = [string, string, string, string];
 
 export const fieldLabels = {
-  zh: ['探索景点', '景点特色', '罗马尼亚语名称', '景点类型', '参观方式', '开放时间', '门票价格', '交通方式', '发现魅力', '游览须知', '更多周边专页', '票价或入场安排在哪里看？', '怎样安排下一段路？'],
-  en: ['Explore', 'Highlights', 'Romanian name', 'Type of attraction', 'How to visit', 'Opening hours', 'Admission and ticket prices', 'Transport options', 'History, architecture and experience', 'Visitor etiquette', 'More nearby guides', 'Where do I check tickets or entry arrangements?', 'How do I plan the next leg?'],
-  ro: ['Explorează', 'Puncte de interes', 'Denumire în română', 'Tip de obiectiv', 'Mod de vizitare', 'Program', 'Acces și tarife', 'Opțiuni de transport', 'Istorie, arhitectură și experiență', 'Reguli de vizitare', 'Alte ghiduri din apropiere', 'Unde consult tarifele sau condițiile de acces?', 'Cum planific următoarea etapă?'],
-  ru: ['Знакомство с местом', 'Что выделяет это место', 'Название на румынском', 'Тип объекта', 'Как посетить', 'Часы работы', 'Вход и стоимость билетов', 'Варианты проезда', 'История, архитектура и впечатления', 'Правила посещения', 'Другие места рядом', 'Где посмотреть цены и условия входа?', 'Как спланировать следующий отрезок?'],
+  zh: ['探索景点', '景点特色', '罗马尼亚语名称', '景点类型', '参观方式', '开放时间', '门票价格', '交通方式', '发现魅力', '游览须知', '更多周边专页', '票价或入场安排在哪里看？', '怎样安排下一段路？', '现场怎么逛'],
+  en: ['Explore', 'Highlights', 'Romanian name', 'Type of attraction', 'How to visit', 'Opening hours', 'Admission and ticket prices', 'Transport options', 'History, architecture and experience', 'Visitor etiquette', 'More nearby guides', 'Where do I check tickets or entry arrangements?', 'How do I plan the next leg?', 'A closer look on site'],
+  ro: ['Explorează', 'Puncte de interes', 'Denumire în română', 'Tip de obiectiv', 'Mod de vizitare', 'Program', 'Acces și tarife', 'Opțiuni de transport', 'Istorie, arhitectură și experiență', 'Reguli de vizitare', 'Alte ghiduri din apropiere', 'Unde consult tarifele sau condițiile de acces?', 'Cum planific următoarea etapă?', 'Ce să urmărești la fața locului'],
+  ru: ['Знакомство с местом', 'Что выделяет это место', 'Название на румынском', 'Тип объекта', 'Как посетить', 'Часы работы', 'Вход и стоимость билетов', 'Варианты проезда', 'История, архитектура и впечатления', 'Правила посещения', 'Другие места рядом', 'Где посмотреть цены и условия входа?', 'Как спланировать следующий отрезок?', 'На что обратить внимание на месте'],
 } satisfies Record<AppLocale, string[]>;
 
 const freeExterior: Translation = ['公共区域外观免费。', 'Free to view from public space.', 'Exteriorul se vede gratuit din spațiul public.', 'Осмотр с общедоступной территории бесплатный.'];

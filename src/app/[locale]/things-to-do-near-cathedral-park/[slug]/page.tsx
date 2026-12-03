@@ -196,6 +196,10 @@ export default async function Page({ params }: Props) {
           <Section title={fields[8]}>
             <p>{place.history[index]}</p>
             <p>{place.highlights[index]}</p>
+            <div className="mt-5 rounded-xl border p-5 sm:p-6" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
+              <h3 className="mb-2 text-lg font-semibold" style={{ color: 'var(--text-primary)' }}>{fields[13]}</h3>
+              <p>{place.onSiteGuide[index]}</p>
+            </div>
           </Section>
           <Section title={copy[10]}><ol className="list-decimal space-y-2 pl-5">
             <li><a className="underline" href={directions + '&travelmode=walking'}>{guide.walk(name)}</a></li>

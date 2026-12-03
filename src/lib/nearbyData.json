@@ -37,6 +37,12 @@
       "Start on the square side to see how the arch meets the boulevard, then cross toward the belfry and park.",
       "Începe dinspre piață ca să vezi legătura arcului cu bulevardul, apoi traversează spre clopotniță și parc.",
       "Начните со стороны площади, чтобы увидеть положение арки относительно бульвара, затем перейдите к колокольне и скверу."
+    ],
+    "onSiteGuide": [
+      "把凯旋门当作读懂市中心格局的第一站。站在大国民议会广场一侧，先辨认面朝大道的钟面和上下两层的分界，再从侧面看拱洞的厚度。过街后回头，教堂钟楼、拱门与广场形成一条连续视线；如果广场有活动，沿周边人行道同样能看出这个关系。",
+      "Use the arch to orient yourself in the centre. From the Great National Assembly Square side, pick out the clock facing the boulevard and the break between the two levels, then look at the depth of the arch from the side. After crossing, look back along the line of the bell tower, arch and square. If an event occupies the square, use the pavement around it.",
+      "Folosește arcul ca reper în centru. Dinspre Piața Marii Adunări Naționale, observă ceasul orientat spre bulevard și separarea celor două niveluri, apoi privește din lateral adâncimea bolții. După traversare, privește înapoi pe axa clopotniță–arc–piață. Dacă piața găzduiește un eveniment, urmează trotuarul de la margine.",
+      "Начните знакомство с центром у арки. Со стороны площади Великого национального собрания найдите часы со стороны бульвара и границу двух ярусов, затем сбоку оцените глубину проёма. После перехода оглянитесь вдоль оси колокольни, арки и площади. Во время мероприятий смотрите с тротуара по периметру."
     ]
   },
   {
@@ -77,6 +83,12 @@
       "With half an hour, pair the belfry with the cathedral exterior. Allow separate time for a service.",
       "Cu o jumătate de oră la dispoziție, vezi clopotnița și exteriorul catedralei. Rezervă timp separat pentru slujbă.",
       "За полчаса осмотрите колокольню и фасад собора. На богослужение отведите отдельное время."
+    ],
+    "onSiteGuide": [
+      "从钟楼一侧走到侧门再回到公园主轴，可以看出四个门廊怎样围绕同一个穹顶展开。钟楼与教堂分开站立，绕行时留意两座建筑之间的空地，它也是最适合看建筑比例的位置。堂内有礼拜时，先走完外圈，再按入口告示安排内访。",
+      "Walk from the belfry side to a side door and back to the park axis to see how four porticoes surround the same dome. The bell tower stands apart; the open ground between the two buildings gives a good view of their proportions. During a service, finish the exterior circuit and use the entrance notice to plan a visit inside.",
+      "Mergi de la clopotniță până la o ușă laterală și revino pe axa parcului pentru a vedea cum cele patru porticuri înconjoară aceeași cupolă. Spațiul liber dintre clopotniță și catedrală permite o comparație a proporțiilor. În timpul slujbei, încheie turul exterior și consultă anunțul de la intrare pentru acces.",
+      "Пройдите от колокольни к боковому входу и вернитесь на ось сквера: так видны четыре портика вокруг одного купола. Пространство между отдельно стоящей колокольней и собором удобно для сравнения пропорций. Во время службы сначала обойдите здание и прочитайте объявление у входа."
     ]
   },
   {
@@ -117,6 +129,12 @@
       "For a short visit, walk from the ruler’s statue to the Alley of Classics and return on a parallel path.",
       "Pentru o vizită scurtă, mergi de la statuia domnitorului la Aleea Clasicilor și întoarce-te pe o alee paralelă.",
       "Для короткой прогулки пройдите от памятника господарю к Аллее классиков и вернитесь по параллельной дорожке."
+    ],
+    "onSiteGuide": [
+      "这是一座适合用人物雕像读城市文化的花园。从大道转进林荫路，先用喷泉作方向标，再到古典作家大道读胸像下的姓名。和大教堂公园的开敞轴线相比，这里的短径更适合边走边停；赶行程时保留作家大道与纪念像两站即可。",
+      "Use the portraits to read the city’s cultural history. Turn off the boulevard, orient yourself at the fountain and read the names beneath the busts on the Alley of Classics. The short paths encourage stops along the way. On a tight itinerary, keep the Alley of Classics and the ruler’s monument as your two stops.",
+      "Descoperă cultura orașului prin portrete. Intră din bulevard, orientează-te după fântână și citește numele de pe soclurile busturilor de pe Aleea Clasicilor. Aleile scurte invită la opriri. Dacă ai puțin timp, păstrează Aleea Clasicilor și statuia domnitorului.",
+      "Знакомьтесь с культурой города по портретам. Сверните с бульвара, сориентируйтесь у фонтана и прочитайте имена под бюстами на Аллее классиков. Короткие аллеи подходят для прогулки с остановками. При нехватке времени достаточно Аллеи классиков и памятника господарю."
     ]
   },
   {
@@ -157,6 +175,12 @@
       "Read the pedestal first, then view the figure from the park side and use the statue as the start of your Central Park walk.",
       "Citește soclul, apoi privește figura dinspre parc și pornește de aici la plimbare.",
       "Сначала прочитайте надпись на постаменте, затем осмотрите фигуру со стороны парка и начните отсюда прогулку."
+    ],
+    "onSiteGuide": [
+      "这处雕像适合两次观察。先从大道方向看抬手的十字架、落地的长剑和人物轮廓，再移到公园入口内侧读基座。它既是单独一站也是进入花园的路标；想理解纪念像为何立在这里，可以回到街侧看看雕像如何面对城市主干道。",
+      "Look at the statue twice: from the boulevard for the raised cross, lowered sword and outline, then from inside the park entrance for the pedestal. It doubles as a landmark for the garden entrance. Return to the street side to see how the figure faces the city’s main boulevard.",
+      "Privește statuia din două puncte: dinspre bulevard pentru crucea ridicată, sabia coborâtă și siluetă, apoi de la intrarea în parc pentru soclu. Statuia marchează și accesul în grădină. Revino spre stradă ca să vezi orientarea ei către bulevard.",
+      "Осмотрите памятник с двух сторон: с бульвара видны поднятый крест, опущенный меч и силуэт, а со стороны входа в парк удобно читать постамент. Памятник служит ориентиром у входа в сад. Со стороны улицы видно, как фигура обращена к главному бульвару."
     ]
   },
   {
@@ -197,6 +221,12 @@
       "Pair City Hall with the neighbouring Organ Hall and compare the clock tower with the former bank frontage.",
       "Leagă Primăria de Sala cu Orgă și compară turnul cu ceas cu fațada fostei bănci.",
       "Совместите мэрию с соседним Органным залом и сравните башню с часами и фасад бывшего банка."
+    ],
+    "onSiteGuide": [
+      "这座建筑最值得看的地方是转角。钟塔把两条街上的立面连在一起，两翼的窗列则顺着各自街道延伸。从对街公共人行道先看全貌，再沿弗拉伊库·珀尔克拉布街一侧走几步看细部，接着步行去管风琴音乐厅，对照两座公共建筑如何处理入口。",
+      "The corner is the focus: the clock tower joins the two street façades, and the window rows run down their respective streets. Look from the public pavement across the street, then walk a few steps on the Vlaicu Pârcălab side for details. Continue to the Organ Hall to compare how the two buildings frame their entrances.",
+      "Colțul este punctul principal: turnul cu ceas unește cele două fațade, iar șirurile de ferestre urmează străzile. Privește de pe trotuarul opus, apoi mergi câțiva pași pe strada Vlaicu Pârcălab pentru detalii. Continuă la Sala cu Orgă pentru a compara intrările.",
+      "Главное здесь — угол здания: башня с часами объединяет два фасада, а ряды окон идут вдоль улиц. Посмотрите с противоположного тротуара, затем пройдите несколько шагов по улице Влайку Пыркэлаб. У Органного зала сравните оформление входов двух зданий."
     ]
   },
   {
@@ -237,6 +267,12 @@
       "Pair the former bank façade with City Hall by day. For organ music, check the programme for the instrument and repertoire.",
       "Ziua, vezi fațada fostei bănci împreună cu Primăria. Pentru orgă, verifică instrumentele și repertoriul în program.",
       "Днём осмотрите фасад бывшего банка вместе с мэрией. Для органного концерта проверьте инструменты и репертуар в афише."
+    ],
+    "onSiteGuide": [
+      "看这座旧银行建筑时，先从大道对面观察中央高起的立面和柱列，近看时再找上部雕饰。白天看建筑与晚上看演出可以分开安排。选票时区分管风琴独奏、室内乐和其他活动，入场前从节目页核对曲目与地点。",
+      "Read the former bank from across the boulevard: start with the raised central façade and columns, then look for the sculpture higher up. Treat daytime architecture and an evening performance as separate stops. Check whether the listing is for solo organ, chamber music or another event, and confirm the programme and venue before booking.",
+      "Privește fosta bancă de peste bulevard: întâi corpul central mai înalt și coloanele, apoi sculptura de sus. Poți separa vizita de zi de concertul de seară. În program, distinge recitalurile de orgă de muzica de cameră și de alte evenimente și verifică sala înainte de rezervare.",
+      "Осмотрите бывший банк с другой стороны бульвара: сначала высокий центр и колонны, затем верхнюю скульптуру. Дневной осмотр и вечерний концерт удобно запланировать отдельно. В афише различайте органные концерты, камерную музыку и другие события, сверяйте программу и площадку."
     ]
   },
   {
@@ -277,6 +313,12 @@
       "For an evening play, read the synopsis and check its language before planning dinner and your walk back.",
       "Pentru un spectacol de seară, verifică rezumatul și limba înainte să planifici cina și întoarcerea pe jos.",
       "Перед вечерним спектаклем проверьте сюжет и язык, затем запланируйте ужин поблизости и путь обратно."
+    ],
+    "onSiteGuide": [
+      "柱廊把沿街的剧院入口变成一个有层次的过渡空间；稍微侧看，比只拍正面更能看清柱列和门之间的距离。白天串联管风琴音乐厅与市政厅，晚上如果选定话剧，把剧目语言、开场时间和观众入口一起记下。",
+      "The colonnade gives depth to the entrance off the boulevard; look slightly across it to see the space between the columns and doors. Join it to the Organ Hall and City Hall by day. For an evening play, note the language, curtain time and audience entrance together.",
+      "Colonada dă adâncime intrării din bulevard. Dintr-un unghi lateral se vede mai bine spațiul dintre coloane și uși. Ziua poți lega teatrul de Sala cu Orgă și Primărie. Pentru seară, notează limba, ora și intrarea spectatorilor.",
+      "Колоннада придаёт глубину входу с бульвара. С небольшого угла лучше видно пространство между колоннами и дверями. Днём включите театр в прогулку к Органному залу и мэрии. На вечер запишите язык спектакля, время и зрительский вход."
     ]
   },
   {
@@ -317,6 +359,12 @@
       "Check the sung language and surtitles before booking opera. For ballet with children, check the running time and interval.",
       "Verifică limba și supratitrarea înainte de a lua bilete la operă. Cu copii la balet, consultă durata și pauza.",
       "Перед покупкой билетов на оперу проверьте язык и титры. Для балета с детьми уточните продолжительность и антракт."
+    ],
+    "onSiteGuide": [
+      "剧院前广场给这座横向展开的建筑留了观赏距离。沿广场边走，比较远处的整体轮廓与近处入口的柱列，再以大道为轴接到中央公园。看演出时把广场当集合点，位置和中场安排都按该场次节目单规划。",
+      "The forecourt gives room to read the theatre’s broad frontage. Walk along its edge to compare the overall shape with the entrance columns up close, then use the boulevard to reach Central Park. If attending a performance, use the forecourt as a meeting point and check seating and intervals for that show.",
+      "Piațeta oferă distanța necesară pentru fațada amplă. Parcurge-i marginea pentru a compara silueta de ansamblu cu coloanele intrării, apoi urmează bulevardul spre Grădina Publică. Pentru spectacol, folosește piațeta ca loc de întâlnire și verifică sectorul și pauzele.",
+      "Площадь позволяет рассмотреть широкий фасад. Пройдите по её краю, сравнивая общий силуэт и колонны у входа, затем следуйте по бульвару в Центральный парк. Перед спектаклем назначьте встречу на площади и проверьте сектора и антракт."
     ]
   },
   {
@@ -357,6 +405,12 @@
       "Use the ticket to identify the entrance and section. For architecture, continue to the library and museums along 31 August Street.",
       "Identifică intrarea și sectorul de pe bilet. Pentru arhitectură, continuă spre bibliotecă și muzee pe strada 31 August.",
       "Сверьте вход и сектор с билетом. Для архитектурной прогулки продолжайте к библиотеке и музеям по улице 31 Августа."
+    ],
+    "onSiteGuide": [
+      "国家宫的外观可作为从主广场转入博物馆街区的中途一站。看街侧立面连续的窗格和宽阔入口，再转入 8 月 31 日街。若当天包括音乐会，把博物馆安排在白天，凭演出时间返回国家宫并在入场前确认座区。",
+      "Use the palace exterior as a stop between the main square and the museum district. Follow the repeated windows and broad entrance before turning onto 31 August Street. If you have a concert the same day, visit the museums in daylight, then return for the performance and check your seating section before entering.",
+      "Folosește exteriorul palatului ca oprire între piața principală și zona muzeelor. Privește șirul de ferestre și intrarea largă înainte să continui pe strada 31 August. Dacă ai concert, vizitează muzeele ziua și revino la palat pentru reprezentație, cu sectorul verificat.",
+      "Фасад дворца — удобная остановка между главной площадью и музеями. Рассмотрите ряд окон и широкий вход, затем сверните на улицу 31 Августа. Если вечером концерт, днём сходите в музеи и вернитесь во дворец, заранее сверив сектор."
     ]
   },
   {
@@ -397,6 +451,12 @@
       "If time is short, prioritise archaeology and history, stop at the wolf statue in the courtyard and walk to the art museum.",
       "Dacă ai puțin timp, alege arheologia și istoria, oprește-te la Lupoaică și continuă pe jos spre muzeul de artă.",
       "При нехватке времени выберите археологию и историю, остановитесь у Волчицы и пройдите к художественному музею."
+    ],
+    "onSiteGuide": [
+      "到门口先看庭院里的母狼雕像和旧校舍轮廓，再进馆从出土器物看起，顺着展签过渡到文件与近现代社会史。同行者对某一时期感兴趣时，集中读那一组展签，比把每个展柜平均看一遍更容易记住脉络。离馆可沿同一条街接国家艺术博物馆。",
+      "Before going in, look at the wolf monument in the courtyard and the outline of the former school. Begin with finds and follow the labels toward documents and modern social history. If your group has a favourite period, spend time on that set of labels. Continue along the same street to the art museum.",
+      "În curte, privește Lupoaica și silueta fostului gimnaziu. În interior, începe cu obiectele arheologice și urmează etichetele spre documente și istoria modernă. Dacă grupul preferă o epocă, acordă mai mult timp acelei secțiuni. Continuă pe aceeași stradă spre muzeul de artă.",
+      "Во дворе осмотрите Волчицу и силуэт бывшей гимназии. Внутри начните с археологических находок, затем по этикеткам перейдите к документам новой истории. Если интересует определённая эпоха, задержитесь в её разделе. По той же улице можно дойти до художественного музея."
     ]
   },
   {
@@ -437,6 +497,12 @@
       "Start at the main museum on 31 August Street. If visiting the history museum too, combine both stops on the same street.",
       "Începe la sediul principal de pe strada 31 August. Dacă mergi și la muzeul de istorie, leagă cele două opriri pe aceeași stradă.",
       "Начните с основного здания на улице 31 Августа. Исторический музей удобно включить в ту же прогулку."
+    ],
+    "onSiteGuide": [
+      "先把红砖旧校舍和馆内收藏作为两部分看。进主馆后，根据当天开放的展厅选一组本地作品，从画面里的服饰、场景或材料寻找时代特征，再去比较其他展厅。离馆后沿 8 月 31 日街看周边建筑，正好把艺术和城市历史串起来。",
+      "Treat the red-brick school building and the collections as two parts of the visit. Once inside, select a group of local works in the open rooms and look at clothes, settings or materials for clues to their period before comparing other rooms. Follow 31 August Street after leaving to connect the art with the historic streetscape.",
+      "Privește separat fostul gimnaziu de cărămidă și colecțiile. Alege în sălile deschise un grup de lucrări locale și observă costumele, decorurile sau materialele înainte de a compara alte săli. După vizită, urmează strada 31 August pentru a lega arta de orașul istoric.",
+      "Разделите осмотр кирпичного здания бывшей гимназии и коллекций. В открытых залах выберите группу местных работ, рассмотрите одежду, обстановку или материалы как признаки эпохи, затем сравните их с другими залами. На улице 31 Августа продолжите знакомство с историей города."
     ]
   },
   {
@@ -477,6 +543,12 @@
       "With children, make the deinothere and traditional clothing your two main stops and decide during the visit whether to add a temporary exhibition.",
       "Cu copiii, fă două opriri principale la dinoteriu și la costumele tradiționale, apoi decide dacă mai vezi o expoziție temporară.",
       "С детьми запланируйте две главные остановки у динотерия и традиционных костюмов, а временную выставку добавьте по силам."
+    ],
+    "onSiteGuide": [
+      "从街上先找带装饰的门拱和立面纹样，再进馆把自然史和民族志分开看。恐象骨架适合从形体大小入手；到了民俗展厅，则挑一套服饰和一件日用物对着展签比较用途。带孩子时把这两种观察各选一项，留一点时间给他们自己挑下一件展品。",
+      "Outside, start with the decorated entrance arch and façade patterns. Inside, separate natural history from ethnography: use size and shape at the deinothere, then compare a costume and a household object using the labels. With children, choose one observation in each part and leave time for them to pick the next exhibit.",
+      "În stradă, observă arcul decorat și motivele fațadei. În interior, separă istoria naturală de etnografie: începe cu dimensiunea și forma dinoteriului, apoi compară un costum și un obiect casnic cu ajutorul etichetelor. Cu copiii, alege un exemplu în fiecare secțiune și lasă-i să aleagă următorul exponat.",
+      "Снаружи осмотрите декор входной арки и узоры фасада. Внутри разделите естественную историю и этнографию: у динотерия начните с размера и формы, затем сравните по этикеткам костюм и бытовой предмет. С детьми выберите по одному примеру в каждом разделе и дайте им самим выбрать следующий экспонат."
     ]
   },
   {
@@ -517,6 +589,12 @@
       "Climb while you have energy. If continuing to Valea Morilor, split the tower stairs and the level lakeside walk into separate parts.",
       "Urcă în turn cât încă ai energie. Spre Valea Morilor, separă treptele turnului de plimbarea pe mal.",
       "Поднимайтесь в башню, пока есть силы. По пути в Валя Морилор разделите лестницы башни и ровную прогулку вдоль озера."
+    ],
+    "onSiteGuide": [
+      "从街边看塔身的竖向比例，可以先理解它作为城市供水设施的原有形态。进馆后再看城市历史陈列，把塔身、楼梯和上层空间当成展览的一部分。和湖边公园同游时，把登塔放在前半程，之后选湖岸轻松步行。",
+      "Read the tall, narrow shape from the street first to understand the building as water infrastructure. Inside, treat the shaft, stairs and upper levels as part of the city history exhibition. If pairing it with the lakeside park, climb the tower first and use the level lakeside paths afterwards.",
+      "Din stradă, observă proporțiile verticale ale fostei construcții de alimentare cu apă. În interior, tratează corpul turnului, scările și spațiile de sus ca parte a vizitei de istorie urbană. Pentru o ieșire combinată, urcă întâi în turn și continuă cu aleile de pe malul lacului.",
+      "С улицы оцените узкие вертикальные пропорции бывшего сооружения водоснабжения. Внутри воспринимайте ствол, лестницу и верхние этажи как часть рассказа об истории города. Если совмещаете с парком, начните с подъёма, затем прогуляйтесь по берегу."
     ]
   },
   {
@@ -557,6 +635,12 @@
       "See the courtyard house first, then read the exhibition timeline to connect Pushkin’s local life with the later memorial museum.",
       "Vezi întâi casa din curte, apoi citește cronologia expoziției ca să legi viața locală a poetului de muzeul memorial.",
       "Начните с дома во дворе, затем прочитайте хронологию выставки, связывающую жизнь Пушкина в городе с историей музея."
+    ],
+    "onSiteGuide": [
+      "这座故居适合先从院落尺度入手。站在院里先辨认低矮的住处与后来设置的展陈空间，再按时间线了解普希金何时来到基希讷乌。阅读展签时可挑一件与流放生活相关的物品，留意展品如何补足一栋小屋能告诉你的故事。",
+      "Start with the scale of the courtyard. Identify the low lodgings and the later exhibition space, then follow the timeline of Pushkin’s arrival in Chișinău. Pick one object connected with exile as you read the labels and see what it adds to the story told by the house itself.",
+      "Pornește de la dimensiunile curții. Identifică locuința joasă și spațiul expozițional amenajat mai târziu, apoi urmărește cronologia sosirii lui Pușkin la Chișinău. Alege un obiect legat de exil și observă ce adaugă la povestea casei.",
+      "Начните с масштаба двора. Найдите низкий жилой домик и позднейшее выставочное пространство, затем проследите хронологию приезда Пушкина. Выберите один предмет, связанный со ссылкой, и посмотрите, чем он дополняет историю дома."
     ]
   },
   {
@@ -597,6 +681,12 @@
       "Split the courtyard equipment and indoor displays. Allow extra time for documents and photo captions if your group is interested in modern history.",
       "Separă tehnica din curte de expozițiile interioare. Lasă timp pentru documente și fotografii dacă grupul este interesat de istoria modernă.",
       "Разделите осмотр техники во дворе и залов. Любителям новой истории стоит выделить время на документы и подписи к фотографиям."
+    ],
+    "onSiteGuide": [
+      "院内的大型装备先给出尺度感，室内的文件与照片则更适合了解它们所在的时代。入馆挑一组明确年代的展品，比较图像、说明与实物，遇到相邻时期可以沿时间顺序继续。若还计划去永恒纪念建筑群，可把两处放在同一历史主题行程中。",
+      "The courtyard equipment gives a sense of scale; documents and photographs indoors show the period it came from. Pick one dated group and compare its images, labels and objects before moving on in chronological order. If you are also visiting the Eternity Memorial, put both visits on the same history outing.",
+      "Tehnica din curte arată dimensiunile, iar documentele și fotografiile din interior explică perioada. Alege un grup datat și compară imaginile, etichetele și obiectele, apoi continuă cronologic. Dacă mergi și la Eternitate, include ambele opriri într-un traseu de istorie.",
+      "Техника во дворе даёт представление о масштабе, а документы и фотографии в залах показывают эпоху. Выберите одну датированную группу и сравните изображения, подписи и предметы, затем двигайтесь по хронологии. Мемориал Вечность можно включить в ту же историческую прогулку."
     ]
   },
   {
@@ -637,6 +727,12 @@
       "Start high for Cascade Stairs photos. With a stroller or for an easy walk, choose the lakeshore and return the same way.",
       "Începe de sus pentru fotografii la Scara Cascadelor. Cu căruciorul sau pentru o plimbare ușoară, alege malul și revino pe același drum.",
       "Для снимков лестницы начните сверху. С коляской или для лёгкой прогулки выберите берег и вернитесь той же дорогой."
+    ],
+    "onSiteGuide": [
+      "湖岸与瀑布阶梯提供两种不同高度的视角。先在阶梯上方看湖面和对岸，再下到水边，沿一段岸线看台阶和林地的高差。亲子、带推车或时间短时，直接选湖岸同侧往返，并把上下台阶留给想看全景的同行者。",
+      "The lake and Cascade Stairs offer two different elevations. Start at the top to see the water and far bank, then walk a section of shore to look back at the change in level. With children, a stroller or limited time, keep an out-and-back route on one shore and leave the stairs to those who want the panorama.",
+      "Lacul și Scara Cascadelor oferă două înălțimi diferite. Începe de sus pentru a vedea apa și malul opus, apoi mergi pe mal și privește diferența de nivel. Cu copii, cărucior sau timp limitat, revino pe același mal și lasă treptele celor care vor panorama.",
+      "Озеро и Каскадная лестница дают два уровня обзора. Сверху видны вода и дальний берег, а с берега можно оценить перепад высот. С детьми, коляской или при нехватке времени пройдите по одному берегу туда и обратно, оставив лестницу тем, кто хочет панораму."
     ]
   },
   {
@@ -677,6 +773,12 @@
       "Use the trellises and plant labels to guide the walk. With one hour, choose an out-and-back path and skip side trails.",
       "Urmărește pergolele și etichetele plantelor. Dacă ai o oră, alege o alee dus-întors și evită ramificațiile.",
       "Ориентируйтесь по перголам и табличкам растений. За час выберите одну дорожку туда и обратно."
+    ],
+    "onSiteGuide": [
+      "把树木园当作一段观察植物的路线。先在主路找有铭牌的植株，比较叶形和树冠，再去花架或水边看园艺空间如何过渡到乔木区。遇到同一类植物可看叶片或树皮差异；想拍植物近景时从步道边取角度。",
+      "Make the arboretum a plant-observation walk. Find labelled specimens on the main path and compare leaf shapes and crowns, then look at how the trellis or waterside areas meet the areas with mature trees. Compare bark or leaves within a group and take close-ups from the paths.",
+      "Transformă plimbarea într-un tur al plantelor. Pe aleea principală caută exemplarele etichetate și compară frunzele și coroanele. La pergole sau la apă, observă trecerea spre arborii mari. Compară scoarța ori frunzele și fotografiază de pe alee.",
+      "Сделайте прогулку наблюдением за растениями. На главной дорожке найдите таблички, сравните форму листьев и крон, затем посмотрите, как участок у перголы или воды переходит к большим деревьям. Для крупного плана оставайтесь на дорожке."
     ]
   },
   {
@@ -717,6 +819,12 @@
       "With half an hour, follow one lake to the next bend and turn back. Extend the loop if you want to see the other lakes.",
       "Cu o jumătate de oră, mergi pe mal până la următoarea curbă și întoarce-te. Extinde bucla pentru celelalte lacuri.",
       "За полчаса пройдите вдоль одного озера до следующего поворота и вернитесь. Продлите маршрут, чтобы увидеть другие озёра."
+    ],
+    "onSiteGuide": [
+      "玫瑰谷的核心体验是几片湖旁逐段走，而不必一次绕完所有水面。沿第一段岸线走到视野开阔处，从水面高度看周边坡地和林线，再按时间选择原路返回或接下一段。团体走散时，用出发的湖岸入口作集合点。",
+      "The main experience is walking the shores in sections. Follow the first lake to an opening and look across the water toward the slopes and trees. Use the time you have to decide whether to return or continue to the next section. For groups, agree to meet at the lakeside entrance where you started.",
+      "Experiența principală este plimbarea pe segmente de mal. La prima deschidere, privește pantele și copacii peste apă, apoi alege dacă revii sau continui. Pentru grupuri, stabilește ca punct de întâlnire intrarea de la primul mal.",
+      "Основное здесь — прогулка отдельными участками берега. Дойдите по первому берегу до открытого вида на склоны и деревья, затем решите, вернуться или продолжить. Для группы назначьте встречу у исходного входа к озеру."
     ]
   },
   {
@@ -757,6 +865,12 @@
       "Read the plan at the gate, pick one collection as your main stop and return on the main path.",
       "Consultă planul la intrare, alege o colecție principală și întoarce-te pe aleea mare.",
       "У входа изучите план, выберите одну основную коллекцию и вернитесь по главной дорожке."
+    ],
+    "onSiteGuide": [
+      "植物园比市中心小公园更适合有目标地走。看入口示意图时先选一片收藏区，再把步行路线按枝叶、树形或生态环境做观察线索。走进深处前记住主入口方向，尤其是还要搭公共交通回市区时，为出园与等车留出一段时间。",
+      "The botanical garden rewards a focused walk. At the entrance plan, choose one collection and watch for leaves, tree shapes or habitat as you go. Before exploring deeper, note the direction back to the main gate. Leave time to exit and catch your return transport to the centre.",
+      "Grădina se vizitează mai bine cu un obiectiv precis. Alege o colecție de pe plan și urmărește frunzele, forma arborilor ori habitatul. Înainte de a merge mai departe, reține direcția porții principale și lasă timp pentru ieșire și transportul de întoarcere.",
+      "Здесь удобнее прогулка с конкретной целью. Выберите коллекцию на плане и наблюдайте за листьями, формой деревьев или местообитаниями. Запомните направление к главным воротам и оставьте время на выход и обратный транспорт."
     ]
   },
   {
@@ -797,6 +911,12 @@
       "Make the fountain and the memorial two stops. Walk the park first, then slow down to read the monument.",
       "Fă două opriri, la fântână și la memorial. Plimbă-te întâi prin parc, apoi oprește-te să citești inscripțiile.",
       "Запланируйте две остановки у фонтана и мемориала. Сначала прогуляйтесь по парку, затем прочитайте надписи."
+    ],
+    "onSiteGuide": [
+      "游览公园时把喷水广场、林荫路和纪念区分开体会。喷泉附近是日常活动区，继续往里走到纪念碑时，给阅读碑文留几分钟。公园从旧墓地转为公共空间的历史，也解释了为何一段普通散步会经过纪念 1903 年受害者的地点。",
+      "Give the fountain, shaded paths and memorial separate stops. The area by the fountain is used for everyday recreation; farther in, take a few minutes to read the memorial. The park’s history on a former cemetery site explains why a public walk passes the memorial to the victims of 1903.",
+      "Separă fântâna, aleile umbrite și memorialul în trei opriri. Lângă fântână vezi viața de zi cu zi, iar mai în interior rezervă câteva minute pentru inscripții. Trecutul parcului, amenajat pe locul unui fost cimitir, explică prezența memorialului victimelor din 1903.",
+      "Разделите прогулку на фонтан, тенистые аллеи и мемориал. У фонтана заметна повседневная жизнь парка, а внутри уделите время надписям. История бывшего кладбища помогает понять, почему прогулка проходит рядом с памятником жертвам 1903 года."
     ]
   },
   {
@@ -837,6 +957,12 @@
       "Start on one shore and decide at the bridge whether to follow the channel. Keep to the side when cyclists pass.",
       "Pornește pe un mal și decide la pod dacă urmezi canalul. Păstrează marginea aleii când trec bicicliștii.",
       "Начните с одного берега и у моста решите, идти ли вдоль канала. Пропускайте велосипедистов, держась края дорожки."
+    ],
+    "onSiteGuide": [
+      "湖与湖之间的水道决定了这里的步行动线。先走一处开阔岸段，再到桥上看看两侧水面的变化，回程可沿原岸线避开绕远。将观水和锻炼分成两段，进入运动区前先看自行车和行人的走向。",
+      "The channels between the lakes shape the walk. Start on an open stretch of bank and look both ways from a bridge to see how the water changes. Return along the same shore to avoid a long detour. Separate the waterfront stroll from the sports area and watch how cyclists and pedestrians move there.",
+      "Canalele dintre lacuri dictează plimbarea. Începe pe un mal deschis, apoi privește în ambele direcții de pe pod. Revino pe același mal ca să eviți un ocol. Separă plimbarea pe lângă apă de zona sportivă și urmărește circulația bicicliștilor și a pietonilor.",
+      "Каналы между озёрами определяют маршрут. Начните на открытом берегу и посмотрите с моста в обе стороны. Чтобы избежать крюка, вернитесь тем же берегом. У спортивной зоны учитывайте движение велосипедистов и пешеходов."
     ]
   },
   {
@@ -877,6 +1003,12 @@
       "Alecu Russo Street divides the park. For a short walk, stay with the lake and woodland on one side.",
       "Strada Alecu Russo împarte parcul. Pentru o plimbare scurtă, rămâi la lacul și pădurea de pe aceeași parte.",
       "Улица Алеку Руссо делит парк. Для короткой прогулки останьтесь у озера и леса по одну сторону улицы."
+    ],
+    "onSiteGuide": [
+      "这里的散步可以从城市道路一下切换到林地。沿一段有树荫的路线到湖边，找一处开敞位置回看林缘，再按同一侧道路返回。带孩子或雨后出行时，把行程缩成树林加一段湖岸，减少斜坡和在阿列库·鲁索街两侧来回穿行。",
+      "The walk moves quickly from urban streets into woodland. Follow a shaded route to the lake, look back at the forest edge from an opening and return on the same side of the road. With children or after rain, keep the route to the woods and one shore segment, limiting slopes and crossings of Alecu Russo Street.",
+      "Plimbarea trece repede de la străzi la pădure. Mergi pe o alee umbrită spre lac, privește liziera dintr-un loc deschis și revino pe aceeași parte a străzii. Cu copii sau după ploaie, scurtează traseul pentru a evita pantele și traversările repetate ale străzii Alecu Russo.",
+      "Маршрут быстро выводит с городских улиц в лес. Пройдите в тени к озеру, с открытого места оглянитесь на опушку и вернитесь по той же стороне. С детьми или после дождя ограничьтесь лесом и одним участком берега, избегая склонов и лишних переходов улицы Алеку Руссо."
     ]
   },
   {
@@ -917,6 +1049,12 @@
       "See the group of domes from the street before checking entry at the gate. The railway station fits a longer visit across town.",
       "Privește cupolele din stradă înainte să verifici accesul la poartă. Gara se potrivește cu un traseu mai lung prin oraș.",
       "Сначала осмотрите купола с улицы, затем уточните вход у ворот. В более длинный маршрут можно включить вокзал."
+    ],
+    "onSiteGuide": [
+      "从院外比较中央主穹顶与周围小穹顶，再转到侧面看这些垂直线条如何从屋面升起。进入院内后，把礼拜与建筑观赏的动线分开，给进出教堂的人留出通道。从这里往火车站走时，可把修道院作为步行段的第一站。",
+      "From outside, compare the main dome with the smaller ones around it, then move to the side to see how they rise from the roofline. Inside the grounds, keep the route to the church clear for worshippers. Use the monastery as the first stop if continuing on foot toward the railway station.",
+      "Din exterior, compară cupola centrală cu cele mici și mergi lateral ca să vezi cum se ridică din acoperiș. În incintă, lasă liber accesul către biserică. Mănăstirea poate fi prima oprire pe traseul pietonal spre gară.",
+      "Снаружи сравните главный купол с малыми, затем сбоку посмотрите, как они поднимаются над крышей. Во дворе оставляйте свободным проход к храму. Монастырь можно сделать первой остановкой на пути к вокзалу."
     ]
   },
   {
@@ -957,6 +1095,12 @@
       "Start where you can see both chapel and former school, then continue along the street to the art museum.",
       "Începe dintr-un punct cu vedere spre capelă și fostul gimnaziu, apoi continuă spre muzeul de artă.",
       "Начните там, откуда видны часовня и бывшая гимназия, затем пройдите к художественному музею."
+    ],
+    "onSiteGuide": [
+      "这处礼拜堂最适合放进城市里的学校建筑路线。站在街侧先看礼拜堂与旧校舍相邻的尺度，再观察砖饰和圆拱。对照附近圣潘捷列伊蒙教堂的石材色带，可以在同一段短步行中辨认两座教堂如何用不同材料表现层次。",
+      "Fit the chapel into a walk through the city’s former schools. From the street, compare its scale with the neighbouring school and look at the brick detail and round arches. At nearby Saint Panteleimon, compare the bands of stone to see how the churches use different materials to create depth.",
+      "Include capela într-un traseu al fostelor școli. Din stradă, compară scara capelei cu a gimnaziului vecin și observă cărămida și arcele. La biserica Sfântul Pantelimon, compară benzile de piatră cu decorul capelei.",
+      "Включите часовню в прогулку по бывшим учебным зданиям. С улицы сравните её масштаб с соседней гимназией и рассмотрите кирпичный декор и круглые арки. В соседней церкви Пантелеймона сравните их с каменными полосами."
     ]
   },
   {
@@ -997,6 +1141,12 @@
       "Start with the twin towers and central pediment. During a service, plan exterior viewing and an interior visit separately.",
       "Observă turnurile și frontonul central. În timpul slujbei, separă vizita la exterior de accesul în interior.",
       "Рассмотрите две башни и центральный фронтон. Во время службы запланируйте внешний и внутренний осмотр отдельно."
+    ],
+    "onSiteGuide": [
+      "街上先看双塔怎样夹住中央入口，再向侧面移动，观察立面高度如何过渡到街区建筑。这座教堂可以和其他市中心宗教建筑做对照。到访遇礼拜时，从公共人行空间完成外观一站，把堂内参观留给礼拜前后。",
+      "From the street, look at how the two towers frame the central entrance, then move sideways to see the transition to surrounding buildings. Compare the cathedral with other places of worship in the centre. If a service is on, finish the exterior stop from the pavement and visit inside around the service schedule.",
+      "Din stradă, observă cum cele două turnuri încadrează intrarea și cum înălțimea fațadei trece către clădirile vecine. Compară catedrala cu alte lăcașuri din centru. Dacă se desfășoară o slujbă, admiră exteriorul de pe trotuar și planifică interiorul în funcție de program.",
+      "С улицы посмотрите, как две башни обрамляют центральный вход, затем сбоку оцените переход к соседним зданиям. Сравните собор с другими храмами центра. Во время службы осмотрите фасад с тротуара, а вход запланируйте по расписанию."
     ]
   },
   {
@@ -1037,6 +1187,12 @@
       "See the stone bands continue round the corner, then compare them with the brickwork at Teodora Church along 31 August Street.",
       "Urmărește benzile de piatră pe latura bisericii, apoi compară-le cu zidăria de la Sfânta Teodora pe strada 31 August.",
       "Проследите полосы камня на боковой стене, затем сравните их с кирпичным декором церкви Феодоры."
+    ],
+    "onSiteGuide": [
+      "它的细部更适合慢看。沿 8 月 31 日街先辨认浅深相间的石带，再从转角看石带怎样绕过扶壁和拱洞。随后去圣特奥多拉教堂，比较同一条街附近的宗教建筑如何分别使用石材与砖饰。",
+      "This is a stop for close observation. Pick out the alternating stone bands from 31 August Street, then view the corner to see how they turn around the arches and projecting parts. Continue to Saint Teodora to compare stone banding with brickwork in the same part of town.",
+      "Privește detaliile pe îndelete. Din strada 31 August identifică benzile de piatră în nuanțe diferite, apoi privește cum se întorc la colț, în jurul arcelor și al părților ieșite. Continuă la Sfânta Teodora pentru a compara piatra cu decorul de cărămidă.",
+      "Уделите время деталям. С улицы 31 Августа найдите чередующиеся полосы камня, затем посмотрите, как они огибают арки и выступы. В церкви Феодоры сравните каменные полосы с кирпичным декором."
     ]
   },
   {
@@ -1077,6 +1233,12 @@
       "Focus on the cornice and window surrounds. Continue toward the government buildings to compare the façades along the same boulevard.",
       "Privește cornișa și ancadramentele, apoi continuă spre clădirile guvernamentale pentru a compara fațadele de pe același bulevard.",
       "Рассмотрите карниз и обрамление окон, затем сравните фасады правительственных зданий на том же бульваре."
+    ],
+    "onSiteGuide": [
+      "街道上的观察重点在上半部：窗框装饰沿立面重复，往上接到复杂檐口和屋顶线。用斜角看，能分辨凸出部位和主墙面之间的层次。接着看总统府或议会，就能在同一条大道上比较历史宅邸与尺度更大的国家办公建筑。",
+      "Look above street level: ornament repeats around the windows and leads up to the elaborate cornice and roofline. From an angle, compare the projecting parts with the main wall. Continue toward the Presidency or Parliament to compare the historic house with the larger state buildings on the same boulevard.",
+      "Privește mai sus de nivelul trotuarului: decorul ferestrelor se repetă până la cornișa elaborată și acoperiș. Din unghi se disting părțile ieșite în relief. Continuă spre Președinție sau Parlament pentru a compara casa istorică cu edificiile de stat de pe același bulevard.",
+      "Поднимите взгляд выше тротуара: декор окон ведёт к сложному карнизу и линии крыши. Под углом лучше видны выступы главной стены. У президентского дворца и парламента сравните исторический особняк с крупными государственными зданиями того же бульвара."
     ]
   },
   {
@@ -1117,6 +1279,12 @@
       "View Parliament and the Presidency from either side of the boulevard and use marked crossings between stops.",
       "Vezi Parlamentul și Președinția de pe cele două trotuare ale bulevardului și traversează pe la trecerile marcate.",
       "Осмотрите парламент и президентский дворец с двух сторон бульвара и пользуйтесь обозначенными переходами."
+    ],
+    "onSiteGuide": [
+      "沿街看这座建筑时，先找到如打开的书一样分开的两翼，再观察宽阔底座怎样把它们连起来。从同一片公共人行空间比较总统府的玻璃竖线，能看出两处建筑对城市主轴的不同回应。拍摄和停留都在开放街侧安排。",
+      "From the street, find the two wings spreading like an open book and the broad base that joins them. Compare the vertical glass lines of the Presidency from the same public pavement to see two responses to the central boulevard. Keep photography and stops on the open street side.",
+      "Din stradă, identifică cele două aripi ca o carte deschisă și baza lată care le unește. Compară liniile verticale ale Președinției de pe același trotuar pentru a vedea două abordări ale bulevardului central. Oprește-te și fotografiază din spațiul public.",
+      "С улицы найдите крылья в форме раскрытой книги и широкое основание, которое их связывает. С тротуара сравните вертикальные линии стекла президентского дворца. Фотографируйте и останавливайтесь на открытой уличной стороне."
     ]
   },
   {
@@ -1157,6 +1325,12 @@
       "Compare the palace’s vertical glass façade with Parliament, then continue to Central Park after a short photo stop.",
       "Compară fațada verticală de sticlă cu Parlamentul, apoi mergi spre Grădina Publică după oprirea pentru fotografii.",
       "Сравните вертикальный стеклянный фасад с парламентом, затем после короткой остановки пройдите в Центральный парк."
+    ],
+    "onSiteGuide": [
+      "玻璃塔身与下部基座是看这座建筑的两个尺度。先从人行道拉开距离看整体，再对照大道另一侧议会较宽的轮廓。把两处放在同一次街景观察里，走到下一个开放路口再过街，停留控制在看外观所需的时间。",
+      "Read the glass tower and its base at two scales. Pull back on the pavement for the full profile, then compare the broader Parliament across the boulevard. Treat them as one streetscape stop, use a marked crossing and plan only the time you need for an exterior visit.",
+      "Privește turnul de sticlă și baza la două scări. Retrage-te pe trotuar pentru siluetă, apoi compară Parlamentul mai lat de peste bulevard. Leagă-le într-o singură oprire arhitecturală, folosește o trecere marcată și rezervă timpul necesar exteriorului.",
+      "Рассмотрите стеклянную башню и основание по отдельности. Отойдите по тротуару для общего вида и сравните более широкий парламент напротив. Объедините осмотр в одну остановку, переходите по разметке и выделите время на фасад."
     ]
   },
   {
@@ -1197,6 +1371,12 @@
       "Check library notices for exhibitions. For an exterior stop, continue along 31 August Street to the history museum.",
       "Pentru expoziții, consultă anunțurile bibliotecii. După o oprire la exterior, continuă pe strada 31 August spre muzeul de istorie.",
       "Для выставок проверьте объявления библиотеки. После осмотра фасада продолжайте по улице 31 Августа к историческому музею."
+    ],
+    "onSiteGuide": [
+      "把图书馆作为这段文化街区的中点。临街先看重复排列的竖向构件与入口，再根据当天安排选择看展或留在公共街道。若下一站是国家历史博物馆，从这里沿 8 月 31 日街继续，省去来回穿过大路。",
+      "Use the library as a midpoint in the cultural district. Start with the repeated vertical elements and entrance, then choose an exhibition or an exterior stop according to the day’s programme. Continue along 31 August Street to the history museum without doubling back across the main boulevard.",
+      "Folosește biblioteca drept punct intermediar. Privește elementele verticale și intrarea, apoi alege o expoziție sau exteriorul după program. Pentru muzeul de istorie continuă pe strada 31 August, fără întoarcere peste bulevard.",
+      "Сделайте библиотеку промежуточной остановкой культурного маршрута. Рассмотрите вертикальные элементы и вход, затем выберите выставку или внешний осмотр по программе дня. К историческому музею продолжайте по улице 31 Августа без возврата к бульвару."
     ]
   },
   {
@@ -1237,6 +1417,12 @@
       "If catching a train, check the departure and platform before deciding how long to spend outside. For architecture, pair with Ciuflea Monastery.",
       "Dacă ai tren, verifică plecarea și peronul înainte să te oprești în piață. Pentru arhitectură, leagă gara de Mănăstirea Ciuflea.",
       "Если едете поездом, сначала проверьте отправление и платформу. Для архитектурной прогулки совместите вокзал с монастырём Чуфля."
+    ],
+    "onSiteGuide": [
+      "站前广场提供了看清中央拱门和两翼对称关系的距离。先从外面分辨正门与站前空间，再根据行程进入候车区域。如果是到访拍照，留在公共区域就能完成这一站，出站后可把丘夫莱亚修道院接成下一段。",
+      "The station square lets you see the relationship between the central arch and symmetrical wings. Identify the main entrance and forecourt from outside, then use the waiting area only as your journey requires. For an architectural visit, the public area is enough; continue to Ciuflea Monastery afterwards.",
+      "Piața oferă distanța necesară pentru arcul central și aripile simetrice. Identifică intrarea și spațiul din față, apoi intră în sala de așteptare dacă ai tren. Pentru arhitectură, spațiul public este suficient, iar apoi poți continua la Mănăstirea Ciuflea.",
+      "С площади видна связь центральной арки и симметричных крыльев. Найдите главный вход и привокзальное пространство, затем при необходимости пройдите в зал ожидания. Для архитектурного осмотра достаточно общедоступной площади, а продолжить можно у монастыря Чуфля."
     ]
   },
   {
@@ -1277,6 +1463,12 @@
       "Follow the axis toward the flame, view the red structure from the side and leave time for the inscriptions and other memorials.",
       "Urmează axa spre flacără, privește structura roșie din lateral și lasă timp pentru inscripții și celelalte monumente.",
       "Пройдите по оси к огню, осмотрите красную конструкцию сбоку и оставьте время на надписи и другие памятники."
+    ],
+    "onSiteGuide": [
+      "从入口沿纪念轴线前进，先看到红色结构的整体，再到侧面理解五道构件怎样围合长明火。回程放慢脚步看其他纪念设施与铭文，不把整个园区简化成只拍尖塔。若同时参观军事历史博物馆，建议把展陈和户外纪念分开留时间。",
+      "Follow the memorial axis from the entrance for the whole red structure, then move to the side to see how its five elements surround the flame. Take time on the return for other monuments and inscriptions. If visiting the Military History Museum as well, set aside separate time for the exhibits and the outdoor memorial.",
+      "Urmează axa de la intrare pentru ansamblul roșu, apoi privește lateral cum cele cinci elemente înconjoară flacăra. La întoarcere, oprește-te la alte monumente și inscripții. Dacă vizitezi și Muzeul Militar, rezervă timp separat pentru expoziție și memorial.",
+      "От входа пройдите по оси, чтобы увидеть красный монумент целиком, затем сбоку рассмотрите пять элементов вокруг огня. На обратном пути уделите время другим памятникам и надписям. Для Военного музея и мемориала отведите отдельное время."
     ]
   },
   {
@@ -1317,6 +1509,12 @@
       "At the top, note the church’s relationship to its burial grounds. Allow time for the sloping return route before the Pushkin House.",
       "Sus, observă legătura bisericii cu cimitirul. Lasă timp pentru panta de la întoarcere, apoi mergi la Casa Pușkin.",
       "Наверху посмотрите, как церковь связана с кладбищем. Учитывайте уклон на обратном пути к дому Пушкина."
+    ],
+    "onSiteGuide": [
+      "上坡时先把小教堂放到老城地形里看，抵达后再辨认紧凑的建筑体量、石墙和周边墓地。这里的观察重点在年代感和场地关系，适合慢走和短停。想把老城继续走透，可与普希金故居组合，同时为坡路预留脚程。",
+      "On the ascent, place the small church in its old-town setting. At the top, look at the compact building, stone walls and burial grounds. The relationship between the church and its site rewards a slow approach. Pair it with Pushkin House for a longer old-town outing and allow time for the slopes.",
+      "La urcare, privește biserica în contextul orașului vechi. Sus, observă volumul compact, zidurile de piatră și cimitirul. Relația cu terenul se înțelege mai bine într-o plimbare lentă. Poți combina oprirea cu Casa Pușkin, lăsând timp pentru pante.",
+      "На подъёме посмотрите на небольшую церковь в контексте старого города. Наверху рассмотрите компактный объём, каменные стены и кладбище. Связь здания с местностью лучше видна при неспешном подходе. Продолжить маршрут можно к дому Пушкина, учитывая уклоны."
     ]
   },
   {
@@ -1357,6 +1555,12 @@
       "Check the Russian-language play, curtain time and entrance on your ticket. By day, pair the exterior with the Organ Hall.",
       "Verifică piesa în limba rusă, ora și intrarea de pe bilet. Ziua, leagă exteriorul de vizita la Sala cu Orgă.",
       "Сверьте русскоязычный спектакль, время и вход по билету. Днём осмотрите фасад вместе с Органным залом."
+    ],
+    "onSiteGuide": [
+      "从街上先看低处的入口和上层向前伸出的体量，再注意海报如何标明当天演出。把剧院作为中心区晚间行程时，先决定要看的俄语剧目，再安排邻近街区的用餐或散步。只看建筑时，可沿街接到管风琴音乐厅，了解同城不同演出空间。",
+      "From the street, compare the entrance below with the upper volume projecting over it, then check the posters by the doors. For an evening in the centre, choose the Russian-language play first, then fit dinner or a walk around it. For an architecture stop, continue to the Organ Hall and compare the two performance spaces.",
+      "Din stradă, compară intrarea de jos cu volumul superior ieșit în față, apoi citește afișele. Pentru o seară în centru, alege întâi piesa în limba rusă, apoi planifică masa sau plimbarea. Pentru arhitectură, continuă spre Sala cu Orgă și compară spațiile de spectacol.",
+      "С улицы сравните нижний вход и выступающий верхний объём, затем прочитайте афиши у дверей. Для вечера в центре сначала выберите русскоязычный спектакль, затем запланируйте ужин или прогулку. При осмотре архитектуры продолжайте к Органному залу и сравните две площадки."
     ]
   }
 ]

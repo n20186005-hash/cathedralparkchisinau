@@ -1,3 +1,4 @@
+import { fieldLabels, venueFacts, visitFacts } from '@/lib/nearbyPractical';
 import { managementNotes } from '@/lib/nearbyManagement';
 import { editorial, extraPhotos } from '@/lib/nearbyEditorial';
 import type { Metadata } from 'next';
@@ -68,14 +69,28 @@ export default async function Page({ params }: Props) {
   const guide = editorial[locale];
   const copy = labels[locale];
   const useful = extra[locale];
+  const fields = fieldLabels[locale];
   const [generalAdmission, etiquette, route] = visit[place.kind as keyof typeof visit][index];
   const publishedAdmission = verifiedAdmission[place.slug];
   const admission = publishedAdmission?.copy[index] ?? generalAdmission;
+  const venue = venueFacts[place.slug];
+  const category = visitFacts[place.kind];
+  const hours = (venue ?? category).hours[index];
+  const price = (venue ?? category).price[index];
+  const programmeUrl = venue?.url ?? publishedAdmission?.url ?? place.website;
+  const ticketUrl = publishedAdmission?.url ?? programmeUrl;
   const url = buildAlternates(locale, attractionPath(place.slug)).canonical;
   const map = attractionMap(place);
   const address = `${place.address}, Chișinău`;
   const directions = `https://www.google.com/maps/dir/?api=1&origin=${directionOrigin}&destination=${mapDestination(place)}`;
   const duration = `${place.duration} ${useful[1]}${place.kind === 'theatre' ? ` · ${useful[9]}` : ''}`;
+  const summaryRows = [
+    [fields[2], <span lang="ro">{place.names[2]}</span>],
+    [fields[3], category.type[index]],
+    [copy[9], address],
+    [fields[4], hours],
+    [useful[0], duration],
+  ];
   const note = managementNotes[place.slug];
   const management = note ? { text: note.copy[index], url: note.url }
     : place.kind === 'park'
@@ -93,12 +108,14 @@ export default async function Page({ params }: Props) {
   const detailPhoto = extraPhotos[place.slug];
   const nextLabel = `${guide.next} · ${nextName}`;
   const faq: [string, React.ReactNode][] = [
-    [useful[4], place.highlights[index]],
-    [useful[5], admission],
+    [useful[4], place.planningTip[index]],
+    [useful[5], <>{hours} {price}</>],
+    [fields[11], <a className="underline" href={ticketUrl}>{copy[15]}</a>],
     [useful[6], etiquette],
     [guide.photograph, photoTip],
     [useful[7], <><a className="underline" href={directions + '&travelmode=walking'}>{guide.walk(name)}</a>{' · '}<a className="underline" href={directions + '&travelmode=transit'}>{guide.transit(name)}</a></>],
     [guide.paired, <a className="underline" href={nextGuide}>{nextLabel}</a>],
+    [fields[12], <a className="underline" href={nextMap}>{guide.map(nextName)}</a>],
     [useful[8], duration],
   ];
   const schema = {
@@ -123,7 +140,8 @@ export default async function Page({ params }: Props) {
             <h1 className="font-display text-4xl font-bold sm:text-5xl">{name}</h1>
             <p className="text-lg">{place.highlights[index]}</p>
             <p>{address} · <a href={map} className="underline">{guide.map(name)}</a></p>
-            <p>{admission} <a href={map} className="underline">{copy[7]}</a></p>
+            <p>{hours}</p>
+            <a href={map} className="underline">{copy[7]}</a>
             <figure>
               {/* The photo lives with the site so the gallery works independently of the source host. */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -131,31 +149,60 @@ export default async function Page({ params }: Props) {
               <figcaption className="mt-2 text-sm"><a className="underline" href={place.slug === 'national-art-museum' ? place.website : place.source}>{useful[10]}</a></figcaption>
             </figure>
           </header>
+          <Section title={fields[0]}>
+            <p>{place.history[index]}</p>
+          </Section>
+          <Section title={copy[0]}>
+            <ul className="list-disc space-y-2 pl-5">
+              <li>{place.planningTip[index]}</li>
+              <li><strong>{useful[0]}</strong> · {duration}</li>
+              <li>{etiquette}</li>
+            </ul>
+          </Section>
+          <Section title={fields[1]}>
+            <p>{place.highlights[index]}</p>
+          </Section>
           <div className="rounded-xl border p-6" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
             <Section title={guide.about(name)}>
               <p>{management.text} <a className="underline" href={management.url}>{copy[14]}</a></p>
-              <p>{place.history[index]}</p>
             </Section>
           </div>
-          <Section title={copy[0]}>
-            <p><strong>{useful[0]}</strong> · {duration}</p>
-            <p>{route}</p>
-          </Section>
           <Section title={copy[1]}>
-            <dl className="rounded-xl border p-5" style={{ borderColor: 'var(--border-color)' }}>
-              <dt className="font-semibold">{copy[9]}</dt><dd className="mb-3">{address}</dd>
-              <dt className="font-semibold">{useful[0]}</dt><dd>{duration}</dd>
+            <dl className="divide-y overflow-hidden rounded-xl border" style={{ borderColor: 'var(--border-color)' }}>
+              {summaryRows.map(([label, value], i) => (
+                <div key={i} className="grid gap-1 px-4 py-3 sm:grid-cols-[minmax(9rem,1fr)_3fr] sm:gap-4">
+                  <dt className="font-semibold">{label}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ))}
             </dl>
           </Section>
-          <Section title={copy[3]}><p>{admission}</p>
-            <a className="underline" href={publishedAdmission?.url ?? place.website}>{copy[15]}</a>
+          <Section title={fields[5]}>
+            <p>{hours}</p>
+            <a className="underline" href={programmeUrl}>{copy[15]}</a>
           </Section>
-          <Section title={guide.observes}><p>{place.highlights[index]}</p></Section>
-          <Section title={copy[11]}><ol className="list-decimal space-y-2 pl-5">
+          <Section title={fields[6]}>
+            <p>{price}</p>
+            {publishedAdmission && <p>{admission}</p>}
+            <a className="underline" href={ticketUrl}>{copy[15]}</a>
+          </Section>
+          <Section title={fields[7]}>
+            <p>{venue?.transit?.[index] ?? useful[2]}</p>
+            <ul className="space-y-2">
+              <li><a className="underline" href={directions + '&travelmode=walking'}>{guide.walk(name)}</a></li>
+              <li><a className="underline" href={directions + '&travelmode=transit'}>{guide.transit(name)}</a></li>
+            </ul>
+          </Section>
+          <Section title={fields[8]}>
+            <p>{place.history[index]}</p>
+            <p>{place.highlights[index]}</p>
+          </Section>
+          <Section title={copy[10]}><ol className="list-decimal space-y-2 pl-5">
             <li><a className="underline" href={directions + '&travelmode=walking'}>{guide.walk(name)}</a></li>
             <li>{route}</li>
             <li><a className="underline" href={nextGuide}>{nextLabel}</a>{' · '}<a className="underline" href={nextMap}>{guide.map(nextName)}</a></li>
           </ol></Section>
+          <Section title={fields[9]}><p>{etiquette}</p></Section>
           <Section title={guide.photo}>
             <p>{photoTip}</p>
             {detailPhoto && <figure>
@@ -164,11 +211,9 @@ export default async function Page({ params }: Props) {
               <figcaption className="mt-2 text-sm"><a className="underline" href={place.source}>{detailPhoto.caption[index]}</a></figcaption>
             </figure>}
           </Section>
-          <Section title={copy[12]}><p>{etiquette}</p></Section>
-          <Section title={copy[13]}><p>{useful[3]}</p></Section>
+          <Section title={copy[12]}><p>{useful[3]}</p></Section>
           <Section title={copy[6]}><a className="underline" href={map}>{copy[7]}</a></Section>
           <Section title={copy[4]}>
-            <p>{useful[2]}</p>
             <p>{address}</p>
             <ul className="space-y-2">
               <li><a className="underline" href={directions + '&travelmode=walking'}>{guide.walk(name)}</a></li>
@@ -182,8 +227,8 @@ export default async function Page({ params }: Props) {
               <p className="pt-2">{answer}</p>
             </details>)}
           </Section>
-          <NearbyDirectory locale={locale} heading={copy[17]} places={attractions
-            .filter((candidate) => candidate.slug !== place.slug && candidate.kind === place.kind).slice(0, 3)} />
+          <NearbyDirectory locale={locale} heading={fields[10]} places={[nextStop, ...attractions
+            .filter((candidate) => candidate.slug !== place.slug && candidate.slug !== nextStop.slug && candidate.kind === place.kind).slice(0, 3)]} />
         </article>
       </div>
     </main>

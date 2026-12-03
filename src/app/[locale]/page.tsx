@@ -1,5 +1,7 @@
 import { setRequestLocale } from 'next-intl/server';
-import { directoryTitle, nearbyPath } from '@/lib/nearby';
+import { attractions, nearbyPath } from '@/lib/nearby';
+import NearbyDirectory from '@/components/NearbyDirectory';
+import { editorial } from '@/lib/nearbyEditorial';
 import type { AppLocale } from '@/lib/seo';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -44,11 +46,14 @@ export default async function HomePage({
         <Gallery />
         <Reviews />
         <MapEmbed />
-        <div className="section-padding text-center">
-          <a className="font-medium underline" style={{ color: 'var(--accent)' }} href={`/${locale}${nearbyPath}`}>
-            {directoryTitle[locale as AppLocale]}
-          </a>
-        </div>
+        <section className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
+          <div className="mx-auto max-w-4xl space-y-5">
+            <NearbyDirectory locale={locale as AppLocale} heading={editorial[locale as AppLocale].home} places={attractions.slice(0, 6)} />
+            <a className="inline-block font-medium underline" style={{ color: 'var(--accent)' }} href={`/${locale}${nearbyPath}`}>
+              {editorial[locale as AppLocale].all}
+            </a>
+          </div>
+        </section>
       </main>
       <Footer />
     </>

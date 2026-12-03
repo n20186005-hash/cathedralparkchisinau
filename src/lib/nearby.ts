@@ -6,8 +6,10 @@ export const attractions = data;
 export type Attraction = (typeof attractions)[number];
 export const attractionPath = (slug: string) => `${nearbyPath}/${slug}`;
 export const localeIndex = (locale: AppLocale) => LOCALES.indexOf(locale);
+export const mapDestination = (place: Attraction) =>
+  encodeURIComponent(`${place.names[2]}, ${place.address}, Chișinău, Moldova`);
 export const attractionMap = (place: Attraction) =>
-  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.names[2] + ', ' + place.address + ', Chișinău, Moldova')}`;
+  `https://www.google.com/maps/search/?api=1&query=${mapDestination(place)}`;
 export const parkManagement = 'https://agsv.md/zonele-de-gestiune-2/';
 
 export const directoryTitle = {

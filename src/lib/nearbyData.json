@@ -24,6 +24,13 @@
       "From the square, line up the arch with the cathedral bell tower.",
       "Din piață, încadrează clopotnița catedralei prin arc.",
       "Со стороны площади совместите арку с колокольней собора."
+    ],
+    "nextStop": "nativity-cathedral",
+    "photoTip": [
+      "从广场人行区域沿中轴拍摄，让门洞框住钟楼，抬镜头时把上层钟面留在画面里。",
+      "Shoot along the axis from the pedestrian square, framing the bell tower through the opening and keeping the clock in view.",
+      "Fotografiază din zona pietonală a pieței, pe ax, încadrând clopotnița prin arc și păstrând ceasul în cadru.",
+      "Снимайте с пешеходной части площади по оси арки, чтобы в проём попала колокольня, а в кадре остались часы."
     ]
   },
   {
@@ -51,6 +58,13 @@
       "Follow the park axis to see the dome, portico and freestanding bell tower.",
       "Urmează axa parcului pentru a vedea cupola, porticul și clopotnița separată.",
       "Пройдите по оси сквера, чтобы увидеть купол, портик и отдельно стоящую колокольню."
+    ],
+    "nextStop": "triumphal-arch",
+    "photoTip": [
+      "从钟楼旁斜拍教堂，把柱廊和穹顶放在同一画面，再沿两侧步道比较四面的构图。",
+      "Photograph the cathedral obliquely from beside the bell tower to fit the portico and dome, then compare the façades from the side paths.",
+      "Fotografiază oblic de lângă clopotniță pentru a prinde porticul și cupola, apoi compară fațadele de pe aleile laterale.",
+      "Снимите собор по диагонали от колокольни, чтобы вместить портик и купол, затем сравните фасады с боковых дорожек."
     ]
   },
   {
@@ -78,6 +92,13 @@
       "Enter by the ruler’s statue and follow the shaded paths to the Alley of Classics.",
       "Intră pe lângă statuia domnitorului și urmează aleile umbrite spre Aleea Clasicilor.",
       "Войдите у памятника господарю и пройдите по тенистым дорожкам к Аллее классиков."
+    ],
+    "nextStop": "stephen-the-great-monument",
+    "photoTip": [
+      "找一条通往喷泉的林荫路，从步道边缘把两侧树列与前方开敞空间一起拍下来。",
+      "Find a shaded path toward the fountain and frame both rows of trees and the opening ahead from the edge of the path.",
+      "Alege o alee umbrită spre fântână și încadrează cele două șiruri de copaci și deschiderea din față.",
+      "Выберите тенистую аллею к фонтану и снимите с края дорожки ряды деревьев и открытое пространство впереди."
     ]
   },
   {
@@ -105,6 +126,13 @@
       "Look for the cross and sword from the park entrance side.",
       "Privește crucea și sabia statuii dinspre intrarea în parc.",
       "Со стороны входа в парк рассмотрите крест и меч в руках фигуры."
+    ],
+    "nextStop": "stephen-the-great-garden",
+    "photoTip": [
+      "退到公园入口内侧取景，把基座、剑尖和手举的十字架收入同一张竖图。",
+      "Step back inside the park entrance for a vertical frame that includes the pedestal, sword and raised cross.",
+      "Retrage-te spre interiorul intrării în parc și încadrează vertical soclul, sabia și crucea ridicată.",
+      "Отойдите внутрь парка и снимите вертикально постамент, меч и поднятый крест."
     ]
   },
   {
@@ -132,6 +160,13 @@
       "View the corner clock tower at the junction with Vlaicu Pârcălab Street.",
       "Privește turnul cu ceas de la intersecția cu strada Vlaicu Pârcălab.",
       "Рассмотрите угловую башню с часами у улицы Влайку Пыркэлаб."
+    ],
+    "nextStop": "organ-hall",
+    "photoTip": [
+      "从路口斜看转角，钟塔下方两翼外墙最容易同时入镜。",
+      "Use the diagonal view at the intersection to frame both wings beneath the corner clock tower.",
+      "Din intersecție, fotografiază oblic pentru a prinde ambele aripi sub turnul cu ceas.",
+      "Снимайте угол по диагонали с перекрёстка, чтобы под башней с часами были видны оба крыла."
     ]
   },
   {
@@ -159,6 +194,13 @@
       "Take in the former bank façade before booking an organ or chamber concert.",
       "Privește fațada fostei bănci și rezervă un concert de orgă sau de cameră.",
       "Рассмотрите фасад бывшего банка и выберите органный или камерный концерт."
+    ],
+    "nextStop": "mihai-eminescu-theatre",
+    "photoTip": [
+      "站到大道另一侧的公共人行道，先拍旧银行建筑的整体，再用长焦看中央立面上的雕塑与柱式。",
+      "From the opposite pavement, take in the former bank as a whole, then zoom in on the sculpture and columns of the central façade.",
+      "De pe trotuarul opus, fotografiază fosta bancă în întregime, apoi apropie sculptura și coloanele fațadei centrale.",
+      "С противоположного тротуара снимите бывший банк целиком, затем приблизьте скульптуру и колонны центрального фасада."
     ]
   },
   {
@@ -186,6 +228,13 @@
       "See the boulevard colonnade by day and check the performance language before booking an evening show.",
       "Privește colonada de pe bulevard ziua și verifică limba spectacolului înainte de a cumpăra bilet.",
       "Днём осмотрите колоннаду, а перед покупкой билета уточните язык вечернего спектакля."
+    ],
+    "nextStop": "organ-hall",
+    "photoTip": [
+      "在剧院前的公共空间稍稍偏离中线，柱子之间的阴影能让入口显出进深。",
+      "Move a little off centre in the public space in front, where shadows between the columns show the depth of the entrance.",
+      "Deplasează-te puțin lateral în spațiul public din față, ca umbrele dintre coloane să scoată în evidență adâncimea intrării.",
+      "Сместитесь немного от центра перед театром: тени между колоннами подчеркнут глубину входа."
     ]
   },
   {
@@ -213,6 +262,13 @@
       "Find the entrance from the forecourt and choose an opera or ballet performance ahead of time.",
       "Identifică intrarea din piațeta teatrului și alege din timp o operă sau un balet.",
       "Найдите вход с площади перед театром и заранее выберите оперу или балет."
+    ],
+    "nextStop": "stephen-the-great-garden",
+    "photoTip": [
+      "在前广场横向拍摄，把阶梯、立柱和屋檐连成三道水平线。",
+      "From the forecourt, frame the steps, columns and roofline as three horizontal bands.",
+      "Din piațetă, încadrează treptele, coloanele și linia acoperișului în trei registre orizontale.",
+      "С площади перед театром снимите ступени, колонны и линию крыши тремя горизонтальными ярусами."
     ]
   },
   {
@@ -240,6 +296,13 @@
       "Approach from 31 August Street and plan an evening around a folk concert or a large production.",
       "Vino dinspre strada 31 August și rezervă seara pentru un concert folcloric sau un spectacol de amploare.",
       "Подойдите со стороны улицы 31 Августа и запланируйте на вечер фольклорный концерт или большое шоу."
+    ],
+    "nextStop": "national-library",
+    "photoTip": [
+      "从建筑侧前方拍摄，让正面成排窗格延伸至转角，保留前方行人空间作尺度。",
+      "Shoot from an oblique angle to carry the repeated windows around the corner, keeping the pedestrian space for scale.",
+      "Fotografiază oblic pentru a urmări șirul ferestrelor până la colț, cu spațiul pietonal ca reper de scară.",
+      "Снимите здание наискосок, чтобы показать ряд окон до угла и оставить пешеходную зону для масштаба."
     ]
   },
   {
@@ -267,6 +330,13 @@
       "Enter the former boys’ school and follow the archaeology and history displays in chronological order.",
       "Intră în fostul gimnaziu de băieți și urmărește cronologic exponatele de arheologie și istorie.",
       "Войдите в здание бывшей мужской гимназии и осмотрите археологические и исторические экспозиции по хронологии."
+    ],
+    "nextStop": "national-art-museum",
+    "photoTip": [
+      "从院内公共通道看旧校舍与卡庇托利尼母狼纪念像的前后关系。",
+      "From the public approach, frame the former school behind the Capitoline Wolf monument.",
+      "De pe accesul public, încadrează fosta școală în spatele monumentului Lupoaicei Capitoline.",
+      "С общедоступного подхода снимите бывшую гимназию за памятником Капитолийской волчице."
     ]
   },
   {
@@ -294,6 +364,13 @@
       "View the former Dadiani school from across the street before exploring the paintings and sculpture.",
       "Privește de peste drum fostul gimnaziu Dadiani, apoi intră pentru pictură și sculptură.",
       "Посмотрите на бывшую гимназию Дадиани с другой стороны улицы, затем осмотрите живопись и скульптуру."
+    ],
+    "nextStop": "national-history-museum",
+    "photoTip": [
+      "从达迪亚尼旧校舍正面观察红砖、浅色石饰和窗拱的节奏，取一张居中的立面照。",
+      "Look at the rhythm of red brick, pale trim and window arches on the former Dadiani school, then take a centred façade shot.",
+      "Observă ritmul cărămizii roșii, al ancadramentelor deschise și al arcelor la fostul gimnaziu Dadiani, apoi fotografiază fațada frontal.",
+      "Рассмотрите ритм красного кирпича, светлой отделки и оконных арок бывшей гимназии Дадиани, затем снимите фасад по центру."
     ]
   },
   {
@@ -321,6 +398,13 @@
       "With children, start at the deinothere skeleton and continue to the traditional clothing and folk collections.",
       "Cu copiii, începe de la scheletul de dinoteriu și continuă spre costumele tradiționale și obiectele de etnografie.",
       "С детьми начните со скелета динотерия, затем перейдите к традиционным костюмам и предметам быта."
+    ],
+    "nextStop": "valea-morilor",
+    "photoTip": [
+      "从街边观察入口拱形与立面装饰，入馆后再用恐象骨架与民俗服饰串起两类展厅。",
+      "Study the entrance arch and façade decoration from the street, then use the deinothere skeleton and folk dress to anchor the two parts of the visit.",
+      "Privește arcul intrării și decorul fațadei din stradă, apoi leagă cele două părți ale vizitei prin scheletul de dinoteriu și costumele populare.",
+      "С улицы рассмотрите арку входа и декор фасада, затем свяжите две части визита через скелет динотерия и народные костюмы."
     ]
   },
   {
@@ -348,6 +432,13 @@
       "Study the tower’s masonry from outside and allow time for the climb.",
       "Privește zidăria turnului din exterior și rezervă timp pentru urcare.",
       "Рассмотрите кладку башни снаружи и оставьте время на подъём."
+    ],
+    "nextStop": "valea-morilor",
+    "photoTip": [
+      "从街边竖拍水塔全高，保留顶部观景层与下部石砌塔身的比例。",
+      "Frame the full tower vertically from the street, keeping the proportions of the lookout level and stone shaft visible.",
+      "Fotografiază turnul pe verticală din stradă, păstrând proporțiile dintre nivelul panoramic și corpul de piatră.",
+      "Снимите башню с улицы вертикально, сохранив пропорции обзорного яруса и каменного ствола."
     ]
   },
   {
@@ -375,6 +466,13 @@
       "Find the poet’s exile-era lodgings in the courtyard and visit them alongside the exhibition.",
       "Identifică în curte locuința poetului din anii exilului și viziteaz-o împreună cu expoziția.",
       "Найдите во дворе домик, где поэт жил в ссылке, и осмотрите его вместе с экспозицией."
+    ],
+    "nextStop": "mazarache-church",
+    "photoTip": [
+      "从小院公共通道看故居的低矮轮廓，构图时把院落和门窗一起纳入。",
+      "From the courtyard path, frame the low house with its yard, doors and windows in context.",
+      "De pe aleea curții, încadrează casa joasă împreună cu spațiul curții, ușa și ferestrele.",
+      "С дорожки во дворе снимите невысокий домик вместе с двором, дверью и окнами."
     ]
   },
   {
@@ -402,6 +500,13 @@
       "Start with the large equipment in the courtyard, then go inside for the historical context.",
       "Începe cu tehnica militară din curte și continuă în săli pentru contextul istoric.",
       "Начните с крупной техники во дворе, затем познакомьтесь с историческим контекстом в залах."
+    ],
+    "nextStop": "ciuflea-monastery",
+    "photoTip": [
+      "先在院内找能容下整件装备的斜角，进馆后对照铭牌与展柜资料理解用途。",
+      "Start with an oblique courtyard view that fits an entire vehicle, then use labels and display cases to understand its role.",
+      "Începe cu un unghi oblic în curte, care cuprinde un vehicul întreg, apoi consultă panourile și vitrinele din interior.",
+      "Начните с ракурса во дворе, в который целиком помещается машина, затем сверяйтесь с табличками и витринами."
     ]
   },
   {
@@ -429,6 +534,13 @@
       "Look out over the lake from the Cascade Stairs and use the lakeside path with a stroller.",
       "Privește lacul de pe Scara Cascadelor, iar cu căruciorul alege poteca de pe mal.",
       "Посмотрите на озеро с Каскадной лестницы, а с коляской выбирайте дорожку вдоль берега."
+    ],
+    "nextStop": "chisinau-water-tower",
+    "photoTip": [
+      "在瀑布阶梯上端拍下台阶和湖面，走到岸边再用水面反光衬托对岸树线。",
+      "From the top of the Cascade Stairs, frame the steps and lake, then use the reflections from the shore to pick out the trees opposite.",
+      "De sus, de pe Scara Cascadelor, încadrează treptele și lacul, apoi fotografiază reflexiile copacilor de pe malul opus.",
+      "Сверху Каскадной лестницы снимите ступени и озеро, а у воды используйте отражения деревьев на другом берегу."
     ]
   },
   {
@@ -456,6 +568,13 @@
       "Take time to read the plant labels and walk between the flower beds and ponds.",
       "Rezervă timp pentru etichetele plantelor și o plimbare între ronduri și iazuri.",
       "Оставьте время на таблички у растений и прогулку между клумбами и прудами."
+    ],
+    "nextStop": "alunelul-park",
+    "photoTip": [
+      "从园路边斜拍花架，利用连续拱形引到远处，再找一张能同时容纳植物与铭牌的近景。",
+      "Shoot the garden trellis obliquely so the repeating arches lead into the distance, then make a close-up that includes the plant and label.",
+      "Fotografiază oblic pergola, cu arcadele în perspectivă, apoi surprinde de aproape planta și eticheta ei.",
+      "Снимите садовую перголу под углом, чтобы арки уходили вдаль, затем сделайте крупный план растения с табличкой."
     ]
   },
   {
@@ -483,6 +602,13 @@
       "Walk one lakeshore and decide whether to continue to the other lakes based on the group’s energy.",
       "Parcurge malul unui lac și continuă spre celelalte în funcție de ritmul grupului.",
       "Пройдите вдоль одного озера и решите по силам группы, идти ли к остальным."
+    ],
+    "nextStop": "eternity-memorial",
+    "photoTip": [
+      "从岸边弯道取横幅，让水面和环湖树线占据画面主体。",
+      "Use a bend in the lakeside path for a wide frame dominated by water and the line of trees around it.",
+      "Dintr-o curbă a aleii de pe mal, fă un cadru larg cu apa și șirul de copaci.",
+      "На повороте дорожки у озера снимите широкую панораму воды и линии деревьев."
     ]
   },
   {
@@ -510,6 +636,13 @@
       "Pick an outdoor collection route at the entrance and leave time for the walk back.",
       "Alege la intrare un traseu prin colecțiile în aer liber și lasă timp pentru întoarcere.",
       "У входа выберите маршрут по открытым коллекциям и оставьте время на обратный путь."
+    ],
+    "nextStop": "rose-valley",
+    "photoTip": [
+      "从园路取景，把前景植物与后方树群放在同一画面，观察园区如何按植物群落分区。",
+      "From a path, frame foreground plants against the trees behind and look at how collections are grouped.",
+      "De pe alee, încadrează plantele din prim-plan cu arborii din fundal și observă cum sunt grupate colecțiile.",
+      "С дорожки снимите растения на переднем плане и деревья вдали, обращая внимание на группировку коллекций."
     ]
   },
   {
@@ -537,6 +670,13 @@
       "Take a shaded walk in Sculeni and leave a moment for the memorials in the park.",
       "Plimbă-te la umbră în cartierul Sculeni și oprește-te la monumentele din parc.",
       "Пройдитесь в тени в районе Скуляны и остановитесь у памятников в парке."
+    ],
+    "nextStop": "dendrarium",
+    "photoTip": [
+      "从喷泉外缘观察喷柱的高低节奏，把林荫步道留在背景；到纪念区后留出安静参观的空间。",
+      "From outside the fountain, frame the jets with the shaded path behind. Give visitors space in the memorial area.",
+      "Din afara fântânii, încadrează jeturile cu aleea umbrită în fundal. Lasă loc vizitatorilor în zona memorială.",
+      "С внешней стороны фонтана снимите струи на фоне тенистой аллеи. У мемориала оставляйте другим посетителям пространство."
     ]
   },
   {
@@ -564,6 +704,13 @@
       "Link the lakeshore and open sports areas on one walk and watch for cyclists when stopping for photos.",
       "Leagă malul lacului de zonele sportive și fii atent la bicicliști când te oprești pentru fotografii.",
       "Соедините берег озера и спортивные площадки, а во время съёмки следите за велосипедистами."
+    ],
+    "nextStop": "alunelul-park",
+    "photoTip": [
+      "从湖岸转折处拍桥与水道，斜向取景能看清分段水面之间的联系。",
+      "At a bend in the shore, frame the bridge and channel diagonally to show how the water is connected.",
+      "La o cotitură a malului, încadrează podul și canalul pe diagonală pentru a arăta legătura dintre luciurile de apă.",
+      "На изгибе берега снимите мост и канал по диагонали, чтобы показать, как соединяются водоёмы."
     ]
   },
   {
@@ -591,6 +738,13 @@
       "Choose a daylight route between the woods and water, and wear grippy shoes after rain.",
       "Alege ziua un traseu între pădure și apă și poartă încălțăminte aderentă după ploaie.",
       "Днём выберите маршрут между лесом и водой, а после дождя наденьте обувь с цепкой подошвой."
+    ],
+    "nextStop": "pushkin-house-museum",
+    "photoTip": [
+      "在湖岸较开阔的步道上回望森林边缘，用林线说明这座公园与周边街区的过渡。",
+      "From an opening on the lakeside path, frame the forest edge to show the transition from woodland to neighbourhood.",
+      "Dintr-o deschidere a aleii de pe mal, încadrează liziera pentru a surprinde trecerea de la pădure la cartier.",
+      "С открытого участка тропы у озера снимите опушку, показывающую переход от леса к городскому району."
     ]
   },
   {
@@ -618,6 +772,13 @@
       "Count the golden domes from outside and leave room for worshippers inside.",
       "Numără cupolele aurii din exterior, apoi lasă loc credincioșilor înăuntru.",
       "Снаружи сосчитайте золотые купола, а внутри оставьте проход прихожанам."
+    ],
+    "nextStop": "chisinau-railway-station",
+    "photoTip": [
+      "在院外向上拍九座金色穹顶，用较宽的取景保留主殿与侧部塔楼。",
+      "Look up from outside the grounds for the nine gilded domes and use a wide frame to keep the main church and side towers together.",
+      "Privește în sus din afara incintei pentru cele nouă cupole aurite și încadrează biserica și turnurile laterale.",
+      "Из-за ограды поднимите взгляд к девяти позолоченным куполам и возьмите широкий кадр храма и боковых башен."
     ]
   },
   {
@@ -645,6 +806,13 @@
       "See the former school chapel’s brickwork from Pușkin Street before walking on to the museum district.",
       "Privește decorația de cărămidă a fostei capele școlare dinspre strada Pușkin, apoi continuă spre muzee.",
       "Рассмотрите кирпичный декор бывшей гимназической часовни с улицы Пушкина, затем пройдите к музеям."
+    ],
+    "nextStop": "national-art-museum",
+    "photoTip": [
+      "从普希金街斜拍礼拜堂和相邻旧校舍，可看清两者相连的尺度与砖饰。",
+      "From Pușkin Street, frame the chapel and neighbouring former school obliquely to show their relationship and brick details.",
+      "De pe strada Pușkin, încadrează oblic capela și fostul gimnaziu alăturat pentru a evidenția proporțiile și cărămida.",
+      "С улицы Пушкина снимите часовню и соседнюю бывшую гимназию по диагонали, чтобы показать пропорции и кирпичный декор."
     ]
   },
   {
@@ -672,6 +840,13 @@
       "See the Catholic cathedral’s twin towers and main façade from Kogălniceanu Street.",
       "Privește cele două turnuri și fațada catedralei catolice din strada Kogălniceanu.",
       "Рассмотрите две башни и главный фасад католического собора с улицы Когэлничану."
+    ],
+    "nextStop": "hertza-house",
+    "photoTip": [
+      "从街侧退一步拍主立面，让两座塔楼和中间山墙完整入镜。",
+      "Step back on the street side to fit both towers and the central pediment into the façade shot.",
+      "Retrage-te spre marginea străzii pentru a încadra cele două turnuri și frontonul central.",
+      "Отойдите на тротуаре, чтобы обе башни и центральный фронтон вошли в кадр."
     ]
   },
   {
@@ -699,6 +874,13 @@
       "Look for horizontal bands of stone and the rounded arches from 31 August Street.",
       "Privește benzile orizontale de piatră și arcadele din strada 31 August.",
       "Со стороны улицы 31 Августа рассмотрите горизонтальные полосы камня и круглые арки."
+    ],
+    "nextStop": "teodora-de-la-sihla-church",
+    "photoTip": [
+      "在两街交角取斜角，拍到半圆拱与沿外墙绕行的深浅石带。",
+      "From the street corner, use an oblique view to frame the round arches and alternating stone bands across the walls.",
+      "Din colțul străzilor, încadrează oblic arcadele semicirculare și benzile de piatră în nuanțe diferite.",
+      "С угла улиц снимите по диагонали полукруглые арки и чередующиеся полосы камня."
     ]
   },
   {
@@ -726,6 +908,13 @@
       "Study the window surrounds and cornice from the boulevard pavement, then frame the entire house.",
       "Privește ancadramentele și cornișa de pe trotuarul bulevardului, apoi fotografiază întreaga casă.",
       "С тротуара бульвара рассмотрите обрамление окон и карниз, затем снимите фасад целиком."
+    ],
+    "nextStop": "presidential-palace",
+    "photoTip": [
+      "沿人行道看檐口的花饰与屋顶起伏，再斜拍把正面和侧墙一起收入。",
+      "Look for the decorated cornice and roof profile from the pavement, then take an angled view of the front and side.",
+      "De pe trotuar, observă cornișa decorată și profilul acoperișului, apoi fotografiază oblic fațada și latura.",
+      "С тротуара рассмотрите декор карниза и силуэт крыши, затем снимите под углом фасад и боковую стену."
     ]
   },
   {
@@ -753,6 +942,13 @@
       "Take in the building’s horizontal lines from the public pavement and continue to Central Park.",
       "Privește liniile orizontale ale clădirii de pe trotuarul public, apoi continuă spre Grădina Publică.",
       "Посмотрите на горизонтальные линии здания с общедоступного тротуара, затем пройдите в Центральный парк."
+    ],
+    "nextStop": "presidential-palace",
+    "photoTip": [
+      "沿大道公共人行道取一个较宽的角度，观察两翼展开的书页形轮廓。",
+      "From public pavement on the boulevard, use a wide angle to trace the open-book shape of the two wings.",
+      "De pe trotuarul public al bulevardului, alege un cadru larg care arată cele două aripi ca o carte deschisă.",
+      "С общедоступного тротуара снимите широкий кадр, чтобы увидеть силуэт двух крыльев в форме раскрытой книги."
     ]
   },
   {
@@ -780,6 +976,13 @@
       "See the tall glass façade from the public pavement and pair the stop with Parliament across the boulevard.",
       "Privește fațada înaltă de sticlă de pe trotuar și leagă oprirea de Parlamentul de peste bulevard.",
       "Посмотрите на высокий стеклянный фасад с тротуара и совместите остановку с осмотром парламента напротив."
+    ],
+    "nextStop": "moldovan-parliament",
+    "photoTip": [
+      "从大道公共人行道仰拍玻璃立面，可把竖向分格与底座的宽度一同记录。",
+      "Look up from the public pavement to show the vertical divisions of the glass façade and the breadth of its base.",
+      "De pe trotuar, fotografiază în sus pentru a arăta rosturile verticale ale fațadei și lățimea bazei.",
+      "С общедоступного тротуара снимите стеклянный фасад снизу, сохранив его вертикальное членение и широкое основание."
     ]
   },
   {
@@ -807,6 +1010,13 @@
       "See the library on 31 August Street and check exhibition and reading-room arrangements before going inside.",
       "Vezi biblioteca de pe strada 31 August și consultă programul expozițiilor și sălilor de lectură înainte de a intra.",
       "Осмотрите библиотеку на улице 31 Августа и заранее проверьте расписание выставок и читальных залов."
+    ],
+    "nextStop": "national-history-museum",
+    "photoTip": [
+      "从街边沿柱列斜拍，先找入口，再在图书馆公告上核对当天展览。",
+      "Shoot along the columns from the street, then locate the entrance and check the library notice for exhibitions.",
+      "Fotografiază coloanele în perspectivă din stradă, apoi caută intrarea și consultă anunțurile despre expoziții.",
+      "С улицы снимите ряд колонн в перспективе, затем найдите вход и проверьте объявления о выставках."
     ]
   },
   {
@@ -834,6 +1044,13 @@
       "View the symmetrical façade from the station square and use the departure information if catching a train.",
       "Privește fațada simetrică din piața gării, iar dacă ai tren, urmărește informațiile despre plecări.",
       "Осмотрите симметричный фасад с привокзальной площади, а перед поездкой проверьте табло отправлений."
+    ],
+    "nextStop": "ciuflea-monastery",
+    "photoTip": [
+      "从站前广场对准中央大拱与两翼，拍完再查看列车出发显示屏。",
+      "From the station square, centre the large arch and its two wings, then check the departure board if travelling.",
+      "Din piața gării, centrează arcul mare și cele două aripi, apoi verifică panoul plecărilor dacă ai tren.",
+      "С привокзальной площади снимите центральную арку и оба крыла, затем проверьте табло отправлений, если едете поездом."
     ]
   },
   {
@@ -861,6 +1078,13 @@
       "Follow the main axis toward the eternal flame and frame the full red monument in wide shots.",
       "Urmează axa principală spre flacăra veșnică și încadrează întreg monumentul roșu în panoramă.",
       "Пройдите по главной оси к Вечному огню и включите весь красный монумент в общий кадр."
+    ],
+    "nextStop": "military-history-museum",
+    "photoTip": [
+      "在通往长明火的轴线上拍纪念结构，侧移几步看五道红色斜柱如何围合火焰。",
+      "Photograph along the axis toward the flame, then step sideways to see how the five red uprights enclose it.",
+      "Fotografiază de pe axa către flacără, apoi deplasează-te lateral ca să vezi cum cele cinci elemente roșii o încadrează.",
+      "Снимите мемориал по оси к огню, затем сместитесь в сторону, чтобы увидеть, как пять красных опор обрамляют пламя."
     ]
   },
   {
@@ -888,6 +1112,13 @@
       "See the church on its rise in the old town and allow extra walking time for the sloping streets.",
       "Privește biserica de pe ridicătura din orașul vechi și lasă timp pentru străzile în pantă.",
       "Осмотрите церковь на возвышенности в старом городе и оставьте время на улицы с уклоном."
+    ],
+    "nextStop": "pushkin-house-museum",
+    "photoTip": [
+      "沿坡接近时从侧前方看小教堂的体量，以坡面与周围老城房屋衬托。",
+      "On the uphill approach, frame the church obliquely with the slope and old-town houses for context.",
+      "La urcare, încadrează oblic biserica, cu panta și casele din orașul vechi în context.",
+      "На подъёме снимите церковь под углом, оставив в кадре склон и дома старого города."
     ]
   },
   {
@@ -915,6 +1146,13 @@
       "Choose a Russian-language evening play and check the ticket date and curtain time.",
       "Alege un spectacol de seară în limba rusă și verifică data și ora de pe bilet.",
       "Выберите вечерний спектакль на русском языке и проверьте дату и время начала на билете."
+    ],
+    "nextStop": "organ-hall",
+    "photoTip": [
+      "从临街人行道斜拍入口雨棚与上层柱列，演出前留意正门旁的剧目海报。",
+      "From the pavement, frame the entrance canopy and upper columns at an angle and look for the playbill by the main door.",
+      "De pe trotuar, încadrează oblic copertina și coloanele de sus, apoi caută afișul lângă intrarea principală.",
+      "С тротуара снимите по диагонали козырёк входа и верхний ряд колонн, затем посмотрите афишу у главной двери."
     ]
   }
 ]
